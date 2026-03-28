@@ -1,0 +1,79 @@
+{
+  "report_title": "Data Wrangling Transformation Report",
+  "generated_at": "2026-03-20 14:30:00",
+  "original_file": "ecommerce_sales.csv",
+  "original_shape": {
+    "rows": 1230,
+    "columns": 14
+  },
+  "final_shape": {
+    "rows": 1152,
+    "columns": 13
+  },
+  "total_steps": 7,
+  "steps": [
+    {
+      "step": 1,
+      "operation": "Remove full-row duplicates",
+      "parameters": {"keep": "first", "removed": 30},
+      "affected_columns": ["all"],
+      "timestamp": "2026-03-20 14:10:15",
+      "rows_after": 1200,
+      "cols_after": 14
+    },
+    {
+      "step": 2,
+      "operation": "Fill with statistic",
+      "parameters": {"column": "unit_price", "statistic": "median", "value": "89.45"},
+      "affected_columns": ["unit_price"],
+      "timestamp": "2026-03-20 14:12:30",
+      "rows_after": 1200,
+      "cols_after": 14
+    },
+    {
+      "step": 3,
+      "operation": "Fill with statistic",
+      "parameters": {"column": "shipping_cost", "statistic": "mean", "value": "24.87"},
+      "affected_columns": ["shipping_cost"],
+      "timestamp": "2026-03-20 14:13:45",
+      "rows_after": 1200,
+      "cols_after": 14
+    },
+    {
+      "step": 4,
+      "operation": "Standardize categorical",
+      "parameters": {"column": "is_returned", "case": "lower"},
+      "affected_columns": ["is_returned"],
+      "timestamp": "2026-03-20 14:15:00",
+      "rows_after": 1200,
+      "cols_after": 14
+    },
+    {
+      "step": 5,
+      "operation": "Winsorize outliers",
+      "parameters": {"column": "unit_price", "lower": -120.5, "upper": 480.5, "method": "IQR"},
+      "affected_columns": ["unit_price"],
+      "timestamp": "2026-03-20 14:18:20",
+      "rows_after": 1200,
+      "cols_after": 14
+    },
+    {
+      "step": 6,
+      "operation": "Drop rows with nulls",
+      "parameters": {"columns": ["region", "payment_method"]},
+      "affected_columns": ["region", "payment_method"],
+      "timestamp": "2026-03-20 14:20:10",
+      "rows_after": 1152,
+      "cols_after": 14
+    },
+    {
+      "step": 7,
+      "operation": "Drop columns",
+      "parameters": {"columns": ["unit_price_str"]},
+      "affected_columns": ["unit_price_str"],
+      "timestamp": "2026-03-20 14:22:00",
+      "rows_after": 1152,
+      "cols_after": 13
+    }
+  ]
+}

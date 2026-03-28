@@ -1,0 +1,1231 @@
+order_id,order_date,customer_id,product_category,unit_price,quantity,discount_pct,region,payment_method,shipping_cost,total_amount,customer_rating,is_returned,unit_price_raw
+1001,2023-06-13,170,Toys,22.15,7,0,North,Cash on Delivery,,157.4,5.0,NO,£22.15
+1002,2023-12-15,304,Electronics,270.2,3,15,South,Credit Card,13.91,702.92,4.0,No,$270.20
+1003,2023-10-14,280,Electronics,129.29,4,15,East,PayPal,16.2,455.79,5.0,No,$129.29
+1004,2023-08-31,275,Clothing,36.76,5,5,East,Cash on Delivery,5.0,179.61,4.0,No,36.76
+1005,2023-03-22,357,Home & Garden,226.8,4,10,West,Bank Transfer,24.75,841.23,5.0,No,£226.80
+1006,2023-03-22,135,Toys,65.79,4,5,North,Credit Card,7.83,257.83,4.0,Yes,$65.79
+1007,2023-01-30,213,Sports,56.64,3,15,West,Credit Card,12.35,156.78,3.0,No,$56.64
+1008,2023-11-20,273,Home & Garden,104.11,3,10,East,Credit Card,11.52,292.62,4.0,No,$104.11
+1009,2023-09-01,341,Clothing,54.28,4,5,East,Bank Transfer,5.06,211.32,4.0,No,54.28
+1010,2023-10-06,169,Beauty,49.85,5,10,East,Cash on Delivery,7.89,232.22,4.0,No,49.85
+1011,2023-01-11,341,Home & Garden,93.4,4,5,South,Bank Transfer,8.53,363.45,,NO,£93.40
+1012,2023-12-21,226,Home & Garden,173.07,4,10,North,PayPal,9.69,632.74,3.0,No,$173.07
+1013,2023-11-11,162,Electronics,236.72,1,20,East,Bank Transfer,17.85,207.23,4.0,No,$236.72
+1014,2023-04-13,323,Toys,29.12,6,0,East,Bank Transfer,,180.39,5.0,No,$29.12
+1015,2023-04-02,131,Sports,137.98,2,5,East,Credit Card,11.43,273.59,5.0,no,$137.98
+1016,2023-04-02,264,Clothing,55.18,5,10,South,PayPal,4.13,252.44,4.0,No,$55.18
+1017,2023-05-19,124,Electronics,241.19,3,5,Central,Cash on Delivery,,714.22,,no,£241.19
+1018,2023-08-06,213,Sports,99.4,4,10,East,Bank Transfer,12.6,370.44,5.0,No,99.4
+1019,2023-07-02,287,Sports,100.46,3,0,North,PayPal,12.92,314.3,5.0,No,£100.46
+1020,2023-05-14,275,Clothing,45.71,6,10,South,Cash on Delivery,6.37,253.2,4.0,No,$45.71
+1021,2023-09-05,226,Beauty,38.07,6,5,West,Cash on Delivery,6.72,223.72,3.0,Yes,$38.07
+1022,2023-03-15,233,Electronics,667.21,3,5,West,Credit Card,49.22,1950.77,3.0,No,$667.21
+1023,2023-05-14,174,Home & Garden,185.32,3,0,East,Credit Card,14.08,570.04,,YES,$185.32
+1024,2023-06-10,242,Beauty,37.38,6,15,West,Cash on Delivery,9.62,200.26,4.0,No ,$37.38
+1025,2023-07-12,386,Home & Garden,198.37,2,0,South,Cash on Delivery,16.17,412.91,4.0,No,$198.37
+1026,2023-10-30,354,Books,12.69,8,0,South,PayPal,9.14,110.66,4.0,No,$12.69
+1027,2023-04-09,148,Home & Garden,251.69,5,5,West,Credit Card,22.52,1218.05,5.0,Yes,251.69
+1028,2023-08-02,116,Clothing,66.17,5,5,West,PayPal,17.14,331.45,4.0,No,$66.17
+1029,2023-08-29,380,Beauty,41.07,4,5,East,Credit Card,10.3,166.37,5.0,No,£41.07
+1030,2023-01-24,270,Home & Garden,175.13,4,0,West,Cash on Delivery,15.53,716.05,4.0,no,$175.13
+1031,2023-09-03,273,Food & Beverages,8.05,7,0,North,Bank Transfer,3.38,59.73,3.0,No,$8.05
+1032,2023-03-28,335,Clothing,31.31,6,0,West,Cash on Delivery,14.44,202.3,3.0,No,£31.31
+1033,2023-02-03,203,Clothing,30.28,6,0,South,Credit Card,0.0,181.68,3.0,No,$30.28
+1034,2023-12-14,256,Electronics,322.23,1,20,North,PayPal,20.66,278.44,3.0,No,$322.23
+1035,2023-12-20,392,Sports,249.69,2,25,North,Credit Card,13.19,387.72,,Yes,$249.69
+1036,2023-11-05,303,Clothing,167.84,3,10,South,Bank Transfer,11.96,465.13,4.0,No,$167.84
+1037,2023-05-19,152,Food & Beverages,24.31,5,0,South,Cash on Delivery,5.32,126.87,4.0, No,$24.31
+1038,2023-02-23,142,Home & Garden,179.84,2,0,South,PayPal,12.92,372.6,5.0,No,£179.84
+1039,2023-09-29,164,Beauty,17.61,7,15,North,Credit Card,4.22,109.0,3.0,No,17.61
+1040,2023-07-06,327,Electronics,228.71,3,20,South,Credit Card,13.14,562.04,4.0,No,£228.71
+1041,2023-03-07,196,Food & Beverages,11.91,7,10,East,Credit Card,12.47,87.5,4.0,No ,11.91
+1042,2023-07-26,107,Toys,21.51,5,0,South,PayPal,11.68,119.23,4.0,No,$21.51
+1043,2023-01-18,382,Toys,26.97,7,0,South,Cash on Delivery,2.86,191.65,3.0,Yes,$26.97
+1044,2023-12-01,156,Food & Beverages,13.95,8,10,East,Cash on Delivery,10.44,110.88,5.0,No,£13.95
+1045,2023-05-01,102,Toys,10.9,7,0,West,Cash on Delivery,9.35,85.65,4.0,No,$10.90
+1046,2023-09-22,176,Books,21.8,5,5,West,Cash on Delivery,11.48,115.03,5.0,no,£21.80
+1047,2023-05-21,175,Electronics,175.46,4,10,South,Credit Card,13.58,645.24,2.0,No,$175.46
+1048,2023-08-04,232,Electronics,338.12,2,15,East,Credit Card,19.93,594.73,,yes,$338.12
+1049,2023-08-13,374,Food & Beverages,49.84,5,10,North,Credit Card,10.44,234.72,5.0,No,$49.84
+1050,2023-04-03,364,Books,9.47,8,0,North,,,81.61,4.0,No,$9.47
+1051,2023-12-21,243,Toys,8.28,6,15,South,Cash on Delivery,3.98,46.21,4.0,No ,£8.28
+1052,2023-10-27,230,Home & Garden,121.35,5,0,West,Credit Card,12.15,618.9,5.0,No,121.35
+1053,2023-12-11,275,Electronics,520.23,2,15,North,Credit Card,28.33,912.72,5.0,Yes,£520.23
+1054,2023-11-27,178,Electronics,798.68,2,25,North,Bank Transfer,40.01,1238.03,3.0, No,798.68
+1055,2023-08-31,121,Sports,56.78,4,0,North,Bank Transfer,7.88,235.0,5.0,No ,$56.78
+1056,2023-12-05,381,Home & Garden,179.47,3,15,West,Bank Transfer,15.38,473.03,3.0,No ,$179.47
+1057,2023-02-17,161,Clothing,43.58,3,0,East,Bank Transfer,6.38,137.12,3.0, No,$43.58
+1058,2023-04-07,163,Home & Garden,132.78,5,5,South,Credit Card,15.75,646.45,4.0,No,$132.78
+1059,2023-01-23,251,Electronics,1000.0,2,15,East,Cash on Delivery,58.6,1758.6,4.0, No,1000.0
+1060,2023-05-27,256,Books,7.07,9,0,East,Cash on Delivery,5.26,68.89,4.0,no,$7.07
+1061,2023-06-18,106,Clothing,62.44,5,10,East,,7.86,288.84,3.0,NO,$62.44
+1062,2023-05-06,150,Toys,37.06,4,0,North,Cash on Delivery,12.49,160.73,5.0,No,37.06
+1063,2023-11-10,219,Clothing,94.65,4,15,West,Bank Transfer,16.29,338.1,2.0,Yes,£94.65
+1064,2023-06-07,306,Home & Garden,147.03,3,10,South,Credit Card,11.37,408.35,5.0, No,£147.03
+1065,2023-05-10,174,Electronics,349.96,3,10,East,Credit Card,18.22,963.11,4.0,NO,349.96
+1066,2023-08-12,233,Electronics,246.65,1,20,North,Credit Card,18.51,215.83,3.0,No,£246.65
+1067,2023-03-15,275,Home & Garden,160.17,3,0,South,Credit Card,15.5,496.01,4.0,Yes,$160.17
+1068,2023-11-04,367,Home & Garden,117.92,3,15,South,Bank Transfer,9.0,309.7,3.0,No,£117.92
+1069,2023-02-09,206,Books,20.47,6,5,East,PayPal,6.9,123.58,,No,£20.47
+1070,2023-12-27,142,Clothing,45.72,5,25,North,Cash on Delivery,6.2,177.65,2.0,No,$45.72
+1071,2023-10-26,256,Sports,126.79,3,0,West,Cash on Delivery,15.79,396.16,5.0, No,£126.79
+1072,2023-04-08,320,Food & Beverages,17.41,6,10,North,Credit Card,0.0,94.01,3.0,No,$17.41
+1073,2023-01-03,136,Toys,51.51,4,5,East,PayPal,6.91,202.65,4.0,No,£51.51
+1074,2023-11-07,233,Electronics,292.39,2,15,West,Bank Transfer,27.53,524.59,4.0,No,£292.39
+1075,2023-10-06,106,Home & Garden,57.69,5,5,,Bank Transfer,5.99,280.02,,No,£57.69
+1076,2023-10-13,116,Electronics,563.82,2,5,East,PayPal,33.35,1104.61,4.0,No,563.82
+1077,2023-10-26,256,Clothing,34.97,2,5,East,PayPal,4.48,70.92,2.0,No,34.97
+1078,2023-02-08,196,Beauty,31.25,5,10,South,Bank Transfer,7.64,148.26,4.0,No,$31.25
+1079,2023-06-07,352,Electronics,222.73,2,10,West,PayPal,20.49,421.4,5.0,No,£222.73
+1080,2023-03-04,287,Home & Garden,278.35,1,10,South,Cash on Delivery,16.1,266.62,5.0,Yes,£278.35
+1081,2023-11-19,242,Books,5.16,8,15,East,PayPal,9.26,44.35,4.0,No,$5.16
+1082,2023-09-08,229,Sports,504.13,2,5,East,Bank Transfer,32.99,990.84,5.0,No,$504.13
+1083,2023-05-29,258,Books,25.43,7,0,South,PayPal,4.46,182.47,,No,$25.43
+1084,2023-02-02,119,Electronics,335.43,3,10,South,Cash on Delivery,23.26,928.92,5.0,NO,$335.43
+1085,2023-05-21,367,Clothing,53.51,4,0,East,,9.29,223.33,4.0,No,$53.51
+1086,2023-05-26,399,Books,17.3,7,0,West,Bank Transfer,12.79,133.89,4.0,No,£17.30
+1087,2023-10-13,160,Electronics,389.3,2,10,Central,PayPal,24.38,725.12,5.0,No,$389.30
+1088,2023-09-13,141,Clothing,75.94,3,0,East,Credit Card,11.82,239.64,3.0,No ,£75.94
+1089,2023-11-25,146,Electronics,396.07,1,15,East,Credit Card,23.09,359.75,,No,£396.07
+1090,2023-07-18,299,Electronics,313.74,1,10,Central,Credit Card,24.61,306.98,4.0,No,$313.74
+1091,2023-03-06,299,Home & Garden,126.85,3,0,North,Credit Card,19.26,399.81,3.0,No,$126.85
+1092,2023-10-08,352,Electronics,278.15,3,20,North,Credit Card,19.81,687.37,5.0,No,$278.15
+1093,2023-10-23,322,Books,13.61,7,10,East,Cash on Delivery,4.52,90.26,3.0,No,$13.61
+1094,2023-08-18,239,Sports,185.09,3,10,West,PayPal,12.64,512.38,3.0,No,$185.09
+1095,2023-10-26,289,Toys,39.47,4,0,West,Credit Card,16.14,174.02,3.0,Yes,$39.47
+1096,2023-07-26,307,Clothing,12.64,8,10,South,Cash on Delivery,1.6,92.61,4.0,Yes,12.64
+1097,2023-08-05,263,Electronics,416.44,1,15,North,PayPal,22.81,376.78,4.0,No,$416.44
+1098,2023-07-01,253,Electronics,330.68,3,15,South,Cash on Delivery,20.54,863.77,3.0, No,330.68
+1099,2023-01-13,297,Books,14.86,6,0,North,Cash on Delivery,9.99,99.15,4.0,No,$14.86
+1100,2023-03-01,275,Sports,86.46,3,5,South,Credit Card,11.64,258.05,4.0,No,$86.46
+1101,2023-01-16,297,Electronics,526.28,1,15,West,Credit Card,35.84,483.18,3.0,no,$526.28
+1102,2023-09-13,289,Beauty,69.59,4,5,North,PayPal,9.4,273.84,,No,69.59
+1103,2023-05-22,314,Electronics,203.84,4,10,West,Credit Card,,752.21,5.0,Yes,$203.84
+1104,2023-08-01,296,Books,18.39,7,5,South,Credit Card,6.34,128.63,3.0, No,18.39
+1105,2023-11-30,265,Sports,64.59,5,15,East,Credit Card,,282.96,4.0,No,64.59
+1106,2023-04-28,306,Food & Beverages,8.86,8,0,North,PayPal,8.35,79.23,, No,8.86
+1107,2023-06-25,239,Sports,76.75,3,5,South,PayPal,11.74,230.48,4.0,No,£76.75
+1108,2023-10-21,178,Toys,45.15,4,0,North,Bank Transfer,8.74,189.34,4.0, No,45.15
+1109,2023-04-20,100,Clothing,88.58,3,5,Central,Credit Card,13.34,265.79,,No,$88.58
+1110,2023-02-10,276,Toys,37.91,6,0,West,Cash on Delivery,14.12,241.58,4.0,No,$37.91
+1111,2023-05-13,281,Electronics,431.1,1,10,East,PayPal,,414.27,3.0,No,£431.10
+1112,2023-03-24,393,Food & Beverages,22.87,7,0,North,PayPal,2.9,162.99,5.0,No ,22.87
+1113,2023-12-08,213,Books,10.88,8,15,Central,Credit Card,9.33,83.31,4.0,No,$10.88
+1114,2023-11-05,224,Toys,36.4,7,20,South,Credit Card,7.07,210.91,,No,$36.40
+1115,2023-09-12,164,Home & Garden,208.9,3,5,North,Credit Card,18.18,613.54,2.0,No,$208.90
+1116,2023-11-21,124,Books,21.87,7,10,East,Credit Card,5.54,143.32,4.0,No,$21.87
+1117,2023-11-04,333,Books,27.18,8,10,Central,PayPal,7.73,203.43,5.0,No,$27.18
+1118,2023-04-04,182,Sports,149.62,3,10,North,PayPal,12.65,416.62,4.0,no,149.62
+1119,2023-11-26,287,Electronics,357.63,1,20,North,PayPal,23.22,309.32,4.0,NO,$357.63
+1120,2023-08-11,307,Electronics,512.27,1,10,Central,Credit Card,36.17,497.21,4.0,NO,$512.27
+1121,2023-11-05,249,Clothing,54.28,5,10,North,Credit Card,10.47,254.73,3.0,No,£54.28
+1122,2023-11-27,363,Electronics,193.03,1,15,North,PayPal,17.71,181.79,4.0, yes,193.03
+1123,2023-05-24,238,Food & Beverages,16.28,6,10,East,Cash on Delivery,4.03,91.94,4.0,No,$16.28
+1124,2023-03-02,192,Clothing,37.9,5,10,West,Cash on Delivery,10.05,180.6,3.0,No,$37.90
+1125,2023-04-19,368,Beauty,30.92,6,5,East,Cash on Delivery,3.43,179.67,4.0,No,30.92
+1126,2023-07-01,361,Clothing,51.17,5,0,Central,,14.65,270.5,4.0,Yes,$51.17
+1127,2023-11-08,153,Electronics,201.86,3,15,East,Credit Card,19.44,534.18,,no,201.86
+1128,2023-11-18,111,Toys,25.15,7,10,North,Cash on Delivery,5.31,163.76,5.0,NO,$25.15
+1129,2023-01-04,130,Sports,40.74,4,0,Central,Credit Card,11.31,174.27,4.0,No,$40.74
+1130,2023-08-01,192,Home & Garden,155.76,3,0,South,Cash on Delivery,17.19,484.47,,No,£155.76
+1131,2023-06-27,393,Books,15.01,6,0,South,Cash on Delivery,7.27,97.33,4.0,No ,$15.01
+1132,2023-04-17,276,Sports,69.78,5,0,East,Bank Transfer,9.8,358.7,,No,£69.78
+1133,2023-03-06,216,Clothing,76.47,5,15,South,Credit Card,5.25,330.25,3.0,NO,76.47
+1134,2023-05-31,367,Beauty,69.25,5,5,North,,10.5,339.44,3.0,No,69.25
+1135,2023-12-12,241,Beauty,19.4,7,20,North,Bank Transfer,3.18,111.82,,No ,$19.40
+1136,2023-05-26,204,Sports,71.71,3,10,South,Credit Card,5.18,198.8,,No,£71.71
+1137,2023-08-04,381,Electronics,204.22,5,5,West,Credit Card,19.17,989.21,2.0,No,$204.22
+1138,2023-10-05,353,Sports,65.63,6,10,East,Cash on Delivery,6.52,360.92,4.0, No,£65.63
+1139,2023-06-09,352,Electronics,454.19,3,5,Central,PayPal,32.04,1326.48,5.0,no,$454.19
+1140,2023-12-22,263,Electronics,9096.7,5,20,South,Credit Card,14.29,1103.45,4.0,No,$272.29
+1141,2023-12-19,338,Clothing,48.19,3,10,South,Credit Card,10.29,140.4,4.0, No,$48.19
+1142,2023-04-29,159,Home & Garden,51.4,4,15,North,Bank Transfer,10.95,185.71,4.0,No,£51.40
+1143,2023-07-27,278,Food & Beverages,24.27,5,0,North,Cash on Delivery,0.37,121.72,3.0,No,£24.27
+1144,2023-05-17,396,Sports,56.51,5,0,South,PayPal,10.76,293.31,2.0, yes,$56.51
+1145,2023-05-11,193,Sports,108.19,3,15,West,PayPal,,288.86,4.0, No,108.19
+1146,2023-01-19,340,Home & Garden,160.83,4,0,Central,PayPal,20.61,663.93,4.0,No,$160.83
+1147,2023-09-04,256,Clothing,108.6,5,5,Central,PayPal,15.22,531.07,3.0,No,$108.60
+1148,2023-07-29,119,Clothing,28.59,6,10,North,PayPal,6.52,160.91,3.0,No,£28.59
+1149,2023-01-27,326,Beauty,9.58,8,10,West,Cash on Delivery,9.92,78.9,5.0,No,$9.58
+1150,2023-05-09,155,Electronics,328.88,2,20,South,PayPal,25.08,551.29,5.0,No ,328.88
+1151,2023-11-30,293,Food & Beverages,43.46,4,25,North,PayPal,3.45,133.83,4.0,No,$43.46
+1152,2023-04-24,129,Books,27.87,7,0,West,Bank Transfer,13.22,208.31,4.0,No,27.87
+1153,2023-03-17,382,Home & Garden,155.47,4,10,East,Cash on Delivery,,575.77,3.0,No,$155.47
+1154,2023-07-24,194,Sports,82.12,4,5,North,Credit Card,11.26,323.32,5.0,No,$82.12
+1155,2023-12-27,174,Home & Garden,209.6,3,20,South,Credit Card,22.45,525.49,5.0,No,$209.60
+1156,2023-04-25,141,Food & Beverages,10.86,5,0,South,Cash on Delivery,3.96,58.26,4.0,No,£10.86
+1157,2023-09-25,382,Food & Beverages,22.42,5,5,East,PayPal,8.99,115.48,2.0,no,$22.42
+1158,2023-10-23,314,Home & Garden,180.26,5,15,East,Bank Transfer,13.69,779.8,5.0,No,£180.26
+1159,2023-04-23,319,Clothing,93.45,3,15,Central,Credit Card,18.37,256.67,4.0, No,$93.45
+1160,2023-10-13,259,Books,59.61,5,5,North,Bank Transfer,7.96,291.11,3.0, No,$59.61
+1161,2023-06-10,252,Food & Beverages,21.5,7,0,South,Credit Card,4.91,155.41,4.0,NO,$21.50
+1162,2023-09-11,136,Clothing,42.64,4,0,East,Credit Card,11.05,181.61,4.0,No,£42.64
+1163,2023-09-12,276,Books,14.81,7,10,East,Cash on Delivery,4.27,97.57,4.0,No,$14.81
+1164,2023-08-10,180,Books,4907.73,10,10,South,Cash on Delivery,1.07,56.78,3.0,No,$6.19
+1165,2023-02-18,394,Sports,74.19,4,5,East,PayPal,7.16,289.08,5.0,No,$74.19
+1166,2023-11-12,340,Electronics,244.48,6,15,West,Credit Card,24.08,1270.93,,No,244.48
+1167,2023-05-25,231,Sports,80.8,2,5,Central,PayPal,18.22,171.74,,No,£80.80
+1168,2023-04-04,152,Food & Beverages,19.07,7,5,West,Cash on Delivery,11.29,138.11,2.0,No,£19.07
+1169,2023-01-21,336,Electronics,198.85,3,15,West,,,530.97,5.0,No,198.85
+1170,2023-08-28,141,Clothing,96.34,5,5,East,Cash on Delivery,5.74,463.36,4.0,No,£96.34
+1171,2023-09-27,162,Beauty,43.34,5,0,West,Cash on Delivery,10.84,227.54,4.0,No,$43.34
+1172,2023-01-09,166,Electronics,298.61,2,10,South,Credit Card,19.06,556.56,4.0,no,$298.61
+1173,2023-08-02,275,Food & Beverages,15.0,7,0,South,Bank Transfer,5.41,110.41,3.0,No ,$15.00
+1174,2023-04-19,336,Home & Garden,151.3,1,15,South,Bank Transfer,12.82,141.43,3.0,No,151.3
+1175,2023-09-16,203,Clothing,83.09,5,0,East,Credit Card,11.23,426.68,3.0,No,$83.09
+1176,2023-03-30,129,Food & Beverages,11.45,8,5,South,PayPal,4.24,91.26,2.0,No,$11.45
+1177,2023-10-01,249,Home & Garden,100.74,4,0,Central,Credit Card,15.45,418.41,4.0,No,£100.74
+1178,2023-06-17,321,Books,12.89,8,5,South,Credit Card,5.51,103.47,4.0,No,$12.89
+1179,2023-12-10,171,Clothing,28.06,6,15,North,Credit Card,3.63,146.74,4.0,No,28.06
+1180,2023-03-14,170,Books,9.96,8,10,East,Bank Transfer,5.16,76.87,4.0,No,$9.96
+1181,2023-06-01,382,Electronics,236.43,2,5,North,PayPal,16.39,465.61,5.0,No,236.43
+1182,2023-03-03,386,Home & Garden,216.77,2,5,North,Credit Card,15.34,427.2,5.0,NO,216.77
+1183,2023-12-06,397,Beauty,49.41,6,10,North,PayPal,7.57,274.38,4.0,Yes,$49.41
+1184,2023-11-23,341,Clothing,60.59,6,15,East,Credit Card,8.26,317.27,4.0,No,60.59
+1185,2023-05-01,162,Sports,160.68,3,0,South,PayPal,11.74,493.78,4.0,No,$160.68
+1186,2023-09-21,166,Clothing,51.35,5,5,West,Credit Card,16.39,260.3,3.0,Yes,51.35
+1187,2023-11-07,211,Toys,35.66,4,20,East,Cash on Delivery,3.27,117.38,5.0,No,$35.66
+1188,2023-08-16,205,Electronics,284.91,4,15,South,Cash on Delivery,17.08,985.77,5.0,Yes,$284.91
+1189,2023-08-08,386,Beauty,49.48,5,5,South,Credit Card,15.81,250.84,4.0,No,$49.48
+1190,2023-04-25,338,Home & Garden,104.61,6,5,South,Credit Card,7.12,603.4,,No,£104.61
+1191,2023-02-20,315,Clothing,16.25,6,0,West,Bank Transfer,6.75,104.25,2.0,No,$16.25
+1192,2023-11-28,161,Electronics,280.52,2,20,North,Cash on Delivery,21.23,470.06,3.0,No,$280.52
+1193,2023-11-28,372,Electronics,611.04,2,25,North,PayPal,29.32,945.88,5.0,No,611.04
+1194,2023-09-12,346,Books,23.84,6,0,West,Cash on Delivery,10.49,153.53,4.0,No ,$23.84
+1195,2023-06-01,153,Clothing,89.12,4,5,,Credit Card,15.89,354.55,5.0, No,$89.12
+1196,2023-06-04,362,Toys,54.42,4,10,North,Cash on Delivery,3.09,199.0,4.0,No,$54.42
+1197,2023-10-12,189,Home & Garden,146.35,4,10,North,Credit Card,6.37,533.23,4.0,No,146.35
+1198,2023-11-28,126,Clothing,60.7,5,10,Central,Credit Card,8.54,281.69,3.0,No,$60.70
+1199,2023-11-25,299,Books,11.01,6,15,West,Cash on Delivery,13.25,69.4,3.0,No,$11.01
+1200,2023-10-28,298,Sports,89.65,5,0,East,Cash on Delivery,12.86,461.11,3.0,No,89.65
+1201,2023-09-15,133,Electronics,408.16,4,5,East,Credit Card,23.87,1574.88,5.0,No,$408.16
+1202,2023-02-15,205,Electronics,547.7,2,20,,Credit Card,34.43,910.75,5.0,NO,$547.70
+1203,2023-03-24,399,Electronics,279.8,3,15,Central,Credit Card,28.16,741.65,4.0,Yes,$279.80
+1204,2023-11-28,304,Sports,83.84,5,20,Central,Credit Card,19.55,354.91,3.0,No,$83.84
+1205,2023-09-03,316,Sports,105.03,3,0,North,Credit Card,9.51,324.6,,No,$105.03
+1206,2023-01-05,167,Home & Garden,189.09,3,10,West,Cash on Delivery,12.55,523.09,3.0,No,£189.09
+1207,2023-02-25,125,Food & Beverages,8.58,6,5,North,Cash on Delivery,2.97,51.88,5.0,No,$8.58
+1208,2023-09-22,189,Toys,9.31,9,0,North,Cash on Delivery,4.19,87.98,4.0, No,$9.31
+1209,2023-01-03,180,Books,11.39,6,5,East,Cash on Delivery,4.79,69.71,3.0,No ,$11.39
+1210,2023-03-24,175,Food & Beverages,9.6,9,0,South,Cash on Delivery,4.92,91.32,4.0,No,£9.60
+1211,2023-08-14,163,Clothing,42.66,5,10,Central,Cash on Delivery,15.49,207.46,3.0,No,$42.66
+1212,2023-10-02,279,Electronics,278.63,3,10,North,PayPal,22.75,775.05,5.0,No,$278.63
+1213,2023-09-18,207,Clothing,43.85,4,0,East,PayPal,6.68,182.08,3.0,No,£43.85
+1214,2023-04-18,343,Electronics,620.18,2,5,Central,PayPal,44.3,1222.64,3.0,no,$620.18
+1215,2023-10-08,160,Books,17.66,8,0,Central,Cash on Delivery,11.96,153.24,2.0,Yes,17.66
+1216,2023-04-23,249,Beauty,50.36,2,0,North,Cash on Delivery,7.71,108.43,3.0,No,$50.36
+1217,2023-05-27,105,Electronics,409.48,4,10,South,Cash on Delivery,28.19,1502.32,4.0,No,$409.48
+1218,2023-10-18,256,Electronics,169.76,4,10,East,PayPal,13.7,624.84,,Yes,£169.76
+1219,2023-09-17,121,Home & Garden,235.38,2,5,North,PayPal,22.94,470.16,5.0,No,$235.38
+1220,2023-11-15,394,Beauty,41.72,4,10,Central,Credit Card,7.77,157.96,4.0, No,$41.72
+1221,2023-09-20,338,Clothing,76.91,6,5,Central,Bank Transfer,12.3,450.69,4.0,Yes,£76.91
+1222,2023-08-21,256,Books,8.78,7,10,,PayPal,5.06,60.37,5.0,No,8.78
+1223,2023-02-20,130,Electronics,137.95,2,0,North,Credit Card,13.22,289.12,5.0,Yes,£137.95
+1224,2023-06-10,283,Electronics,451.57,4,5,,Credit Card,31.38,1747.35,3.0, No,451.57
+1225,2023-05-04,323,Beauty,52.31,5,5,Central,PayPal,12.54,261.01,,No,52.31
+1226,2023-04-26,163,Beauty,27.6,5,0,North,Credit Card,2.11,140.11,4.0,NO,$27.60
+1227,2023-12-22,278,Electronics,194.21,3,10,South,Cash on Delivery,17.24,541.61,4.0,No,$194.21
+1228,2023-06-19,341,Beauty,76.07,3,10,South,Credit Card,11.07,216.46,,NO,76.07
+1229,2023-11-26,329,Books,8.28,9,15,East,Cash on Delivery,0.0,63.34,3.0,no,£8.28
+1230,2023-09-11,341,Food & Beverages,40.17,6,5,North,Cash on Delivery,7.0,235.97,,No,40.17
+1231,2023-11-02,364,Home & Garden,89.24,4,20,North,Credit Card,4.69,290.26,4.0,No,$89.24
+1232,2023-07-29,381,Books,20.64,6,5,Central,PayPal,9.04,126.69,4.0, No,20.64
+1233,2023-08-24,227,Home & Garden,118.79,5,0,Central,Bank Transfer,13.23,607.18,5.0,No,118.79
+1234,2023-07-25,278,Sports,141.96,3,0,West,PayPal,19.53,445.41,,No ,$141.96
+1235,2023-04-07,338,Electronics,228.54,2,5,North,PayPal,16.78,451.01,3.0,No,$228.54
+1236,2023-10-11,308,Electronics,276.55,3,5,South,Credit Card,14.97,803.14,3.0,No,276.55
+1237,2023-05-10,399,Clothing,56.14,7,5,East,PayPal,10.45,383.78,4.0,no,$56.14
+1238,2023-01-13,105,Sports,63.62,3,10,,Cash on Delivery,3.88,175.65,4.0,No,$63.62
+1239,2023-09-16,213,Clothing,79.66,4,15,Central,Credit Card,14.97,285.81,4.0,No,£79.66
+1240,2023-03-31,191,Sports,81.24,4,5,East,PayPal,6.62,315.33,4.0,No,£81.24
+1241,2023-12-11,185,Beauty,38.65,5,10,North,PayPal,5.84,179.76,4.0,No,$38.65
+1242,2023-12-16,173,Electronics,182.47,2,10,Central,Bank Transfer,20.64,349.09,,No ,$182.47
+1243,2023-12-03,314,Sports,29.16,7,20,Central,Cash on Delivery,13.02,176.32,4.0,No,$29.16
+1244,2023-06-11,129,Home & Garden,127.25,6,5,North,Credit Card,15.37,740.7,4.0,No,£127.25
+1245,2023-01-08,319,Food & Beverages,59.03,5,5,East,Credit Card,7.7,288.09,3.0, No,$59.03
+1246,2023-12-07,308,Electronics,444.12,2,25,South,Credit Card,28.13,694.31,3.0,No,$444.12
+1247,2023-07-01,182,Sports,103.99,2,10,South,PayPal,8.89,196.07,,NO,£103.99
+1248,2023-12-20,183,Food & Beverages,15.49,7,20,North,Bank Transfer,6.32,93.06,4.0,No,$15.49
+1249,2023-12-19,293,Beauty,43.82,6,10,East,Cash on Delivery,8.51,245.14,4.0, yes,43.82
+1250,2023-11-16,325,Sports,138.04,4,20,Central,PayPal,16.61,458.34,1.0,Yes,£138.04
+1251,2023-05-15,363,Home & Garden,77.57,4,10,East,Credit Card,3.47,282.72,4.0,No,$77.57
+1252,2023-06-16,355,Books,26.19,5,0,North,Cash on Delivery,7.3,138.25,,No,$26.19
+1253,2023-11-16,389,Food & Beverages,25.26,5,15,East,Bank Transfer,7.36,114.72,5.0,No,£25.26
+1254,2023-05-23,280,Books,21.48,7,0,South,,,154.39,3.0,NO,$21.48
+1255,2023-03-28,372,Electronics,373.54,3,20,West,Credit Card,24.82,921.32,4.0,No,373.54
+1256,2023-08-17,341,Beauty,43.76,3,0,South,PayPal,11.62,142.9,5.0,No,£43.76
+1257,2023-12-10,367,Sports,146.99,5,15,North,Cash on Delivery,13.82,638.53,3.0,No ,146.99
+1258,2023-10-03,104,Sports,141.16,4,0,North,PayPal,11.37,576.01,,No,£141.16
+1259,2023-08-21,390,Clothing,46.08,6,10,West,PayPal,8.89,257.72,3.0,No,46.08
+1260,2023-02-23,252,Sports,78.82,3,0,South,PayPal,6.48,242.94,4.0,No,$78.82
+1261,2023-09-06,341,Home & Garden,147.31,2,0,West,Cash on Delivery,21.27,315.89,4.0,No,$147.31
+1262,2023-12-28,141,Sports,227.8,3,20,North,Credit Card,16.8,563.52,4.0, Yes,$227.80
+1263,2023-03-15,225,Electronics,161.46,4,15,South,PayPal,11.42,560.38,5.0,no,$161.46
+1264,2023-08-04,189,Sports,50.41,6,0,East,Cash on Delivery,9.05,311.51,,No,$50.41
+1265,2023-11-23,194,Beauty,47.05,5,10,Central,Credit Card,9.91,221.64,4.0,No,$47.05
+1266,2023-10-16,141,Electronics,307.73,2,15,Central,PayPal,29.89,553.03,4.0,No ,$307.73
+1267,2023-10-03,341,Beauty,47.26,4,5,North,Cash on Delivery,11.42,191.01,,No,£47.26
+1268,2023-10-05,102,Home & Garden,158.16,5,15,South,Bank Transfer,11.51,683.69,5.0,No,158.16
+1269,2023-06-08,202,Food & Beverages,15.8,6,0,North,PayPal,3.9,98.7,5.0,No,$15.80
+1270,2023-05-14,158,Toys,61.78,6,5,East,Credit Card,0.23,352.38,4.0,No,$61.78
+1271,2023-11-05,281,Books,6.74,8,10,East,Cash on Delivery,0.89,49.42,5.0,No,$6.74
+1272,2023-11-06,184,Sports,69.39,6,10,Central,Credit Card,9.45,384.16,5.0,no,$69.39
+1273,2023-11-20,185,Food & Beverages,16.78,7,15,Central,Bank Transfer,11.24,111.08,5.0,No,$16.78
+1274,2023-12-02,256,Home & Garden,61.56,4,15,South,Credit Card,7.1,216.4,4.0,No,$61.56
+1275,2023-08-02,298,Clothing,50.37,4,10,East,Credit Card,3.48,184.81,3.0,no,$50.37
+1276,2023-07-29,141,Sports,240.98,3,5,West,Cash on Delivery,21.21,708.0,,No,$240.98
+1277,2023-11-03,159,Toys,29.64,6,15,West,Bank Transfer,13.0,164.16,5.0, No,29.64
+1278,2023-09-17,180,Toys,32.92,5,5,North,Cash on Delivery,8.23,164.6,3.0,no,$32.92
+1279,2023-10-05,393,Toys,15.62,6,15,South,Credit Card,0.08,79.74,2.0,No,15.62
+1280,2023-11-02,225,Home & Garden,102.87,4,10,South,PayPal,9.76,380.09,4.0,No,102.87
+1281,2023-11-26,285,Toys,24.32,6,10,North,PayPal,2.07,133.4,4.0, yes,$24.32
+1282,2023-05-31,178,Electronics,255.94,1,5,North,PayPal,,263.64,4.0,No,$255.94
+1283,2023-06-13,256,Books,28.47,6,5,North,Cash on Delivery,8.78,171.06,5.0, No,$28.47
+1284,2023-02-21,125,Electronics,396.48,2,5,East,Credit Card,22.13,775.44,4.0,No,$396.48
+1285,2023-08-24,117,Clothing,31.55,4,15,South,Cash on Delivery,4.28,111.55,2.0,Yes,$31.55
+1286,2023-01-19,249,Clothing,62.21,3,0,North,Credit Card,6.73,193.36,5.0,No,$62.21
+1287,2023-07-15,226,Home & Garden,179.6,1,10,North,PayPal,7.22,168.86,3.0,No,$179.60
+1288,2023-08-12,142,Sports,185.68,2,0,West,Cash on Delivery,20.29,391.65,3.0,NO,$185.68
+1289,2023-05-12,307,Home & Garden,308.56,2,10,West,Bank Transfer,24.61,580.02,5.0,no,308.56
+1290,2023-08-28,399,Home & Garden,84.28,6,15,East,Cash on Delivery,12.12,441.95,4.0,no,$84.28
+1291,2023-01-16,224,Clothing,36.67,5,0,South,PayPal,3.54,186.89,3.0,NO,$36.67
+1292,2023-01-19,291,Clothing,29.33,6,15,Central,Credit Card,9.61,159.19,4.0,Yes,$29.33
+1293,2023-11-09,388,Clothing,48.93,5,15,North,Credit Card,2.93,210.88,4.0,No ,$48.93
+1294,2023-06-08,348,Electronics,378.78,3,20,North,PayPal,20.93,930.0,4.0,No,378.78
+1295,2023-03-09,248,Books,24.57,6,5,South,Cash on Delivery,2.68,142.73,5.0,No,$24.57
+1296,2023-08-05,317,Sports,101.09,3,0,North,Credit Card,13.04,316.31,2.0,No,£101.09
+1297,2023-10-25,141,Books,12.78,8,0,South,Cash on Delivery,3.54,105.78,5.0,NO,$12.78
+1298,2023-04-15,263,Home & Garden,151.04,5,0,Central,Credit Card,,773.12,4.0,NO,$151.04
+1299,2023-09-08,191,Clothing,36.23,3,0,East,PayPal,5.67,114.36,4.0,No,£36.23
+1300,2023-02-15,152,Food & Beverages,50.22,4,0,South,Bank Transfer,3.7,204.58,4.0, No,$50.22
+1301,2023-01-27,233,Books,6.71,8,0,Central,Bank Transfer,9.83,63.51,4.0,Yes,$6.71
+1302,2023-08-08,142,Home & Garden,153.55,2,5,North,Cash on Delivery,14.47,306.22,5.0,No,$153.55
+1303,2023-08-11,310,Electronics,825.17,3,15,North,Credit Card,42.64,2146.82,5.0,No,$825.17
+1304,2023-09-13,242,Clothing,55.19,4,0,East,Bank Transfer,10.19,230.95,4.0, No,£55.19
+1305,2023-10-12,270,Home & Garden,127.31,6,0,East,,8.82,772.68,3.0,No,$127.31
+1306,2023-12-23,148,Home & Garden,117.09,5,15,North,Credit Card,9.41,507.04,4.0,No,117.09
+1307,2023-08-03,143,Books,13.71,7,0,South,Cash on Delivery,7.28,103.25,4.0,Yes,£13.71
+1308,2023-05-26,280,Books,29.8,6,0,East,Cash on Delivery,4.5,183.3,4.0,No,$29.80
+1309,2023-11-02,396,Books,4.96,10,10,East,PayPal,5.36,50.0,5.0,No,£4.96
+1310,2023-05-06,133,Toys,63.15,4,15,East,Credit Card,7.21,221.92,3.0,No,$63.15
+1311,2023-07-05,192,Toys,14.39,6,10,South,Cash on Delivery,6.11,83.82,4.0,no,14.39
+1312,2023-02-11,361,Sports,91.89,4,0,North,Credit Card,2.45,370.01,4.0,No,91.89
+1313,2023-01-13,124,Beauty,34.96,6,5,South,Cash on Delivery,1.26,200.53,3.0,No,£34.96
+1314,2023-12-19,363,Electronics,402.65,3,20,North,PayPal,,993.34,3.0,no,$402.65
+1315,2023-11-12,270,Electronics,134.93,2,15,Central,Credit Card,19.86,249.24,4.0,No,$134.93
+1316,2023-10-03,229,Electronics,377.99,2,10,East,Credit Card,21.17,701.55,1.0,No,£377.99
+1317,2023-06-24,201,Books,5645.36,5,5,South,Cash on Delivery,6.33,202.36,4.0,NO,$41.27
+1318,2023-03-29,196,Food & Beverages,8.94,8,0,West,PayPal,11.33,82.85,3.0,No,8.94
+1319,2023-03-22,199,Clothing,60.47,6,0,East,PayPal,10.1,372.92,4.0,No,$60.47
+1320,2023-04-28,366,Food & Beverages,12.69,6,5,South,Credit Card,0.0,72.33,3.0,No,$12.69
+1321,2023-08-14,315,Electronics,371.19,3,15,West,PayPal,25.9,972.43,4.0,No ,£371.19
+1322,2023-10-08,301,Beauty,43.75,6,5,West,Credit Card,11.19,260.56,,No,$43.75
+1323,2023-09-21,341,Clothing,39.91,7,10,East,Cash on Delivery,9.1,260.53,4.0,YES,$39.91
+1324,2023-05-09,185,Electronics,382.88,2,20,North,Credit Card,31.64,644.25,5.0,No,£382.88
+1325,2023-12-16,291,Home & Garden,345.09,3,15,East,Credit Card,21.57,901.55,4.0,No,£345.09
+1326,2023-10-16,244,Clothing,49.99,5,5,West,Cash on Delivery,8.28,245.73,4.0,Yes,$49.99
+1327,2023-08-16,335,Clothing,78.82,4,5,North,Credit Card,10.15,309.67,4.0,No ,£78.82
+1328,2023-09-04,200,Clothing,28.81,5,15,North,PayPal,10.4,132.84,3.0,No,£28.81
+1329,2023-06-28,296,Toys,18.18,7,15,West,PayPal,11.23,119.4,4.0,No,£18.18
+1330,2023-04-27,365,Books,19.0,4,5,North,PayPal,3.23,75.43,,NO,£19.00
+1331,2023-06-06,226,Clothing,115.51,4,0,West,Cash on Delivery,18.65,480.69,5.0,No,$115.51
+1332,2023-10-22,124,Books,17.92,6,10,East,Cash on Delivery,7.89,104.66,,No,$17.92
+1333,2023-01-08,265,Sports,89.79,4,0,South,Credit Card,6.41,365.57,5.0,NO,£89.79
+1334,2023-03-04,213,Clothing,54.98,7,10,North,Bank Transfer,8.89,355.26,5.0,No,£54.98
+1335,2023-01-24,303,Home & Garden,74.92,3,15,West,PayPal,16.74,207.79,5.0,No,$74.92
+1336,2023-01-21,384,Electronics,405.87,2,5,South,Bank Transfer,28.84,799.99,3.0,Yes,$405.87
+1337,2023-11-17,256,Electronics,466.36,4,20,East,Credit Card,28.12,1520.47,4.0,No,$466.36
+1338,2023-10-05,249,Sports,83.76,3,5,East,PayPal,8.11,246.83,,NO,£83.76
+1339,2023-07-18,298,Electronics,237.17,2,10,East,PayPal,20.54,447.45,5.0,No,£237.17
+1340,2023-02-23,135,Books,17.13,6,0,Central,Bank Transfer,7.23,110.01,3.0,No,$17.13
+1341,2023-07-25,184,Sports,84.4,5,10,East,PayPal,10.54,390.34,4.0,No,$84.40
+1342,2023-07-18,373,Electronics,290.24,3,20,South,Credit Card,15.4,711.98,5.0,No,$290.24
+1343,2023-03-29,301,Books,42.86,4,15,Central,Cash on Delivery,15.34,161.06,,No,£42.86
+1344,2023-07-03,104,Clothing,48.61,4,0,East,Bank Transfer,6.66,201.1,3.0,No,£48.61
+1345,2023-06-21,164,Beauty,36.23,5,10,South,Cash on Delivery,10.62,173.66,5.0,No,$36.23
+1346,2023-09-06,306,Home & Garden,101.28,4,10,North,Credit Card,11.54,376.15,4.0,No,101.28
+1347,2023-09-12,327,Toys,42.56,5,0,West,Cash on Delivery,8.46,221.26,3.0,No,£42.56
+1348,2023-01-24,351,Books,13.7,7,0,,Cash on Delivery,,105.86,3.0,no,£13.70
+1349,2023-06-13,194,Electronics,216.83,1,5,East,PayPal,20.5,226.49,4.0,No,$216.83
+1350,2023-09-09,379,Books,29.04,7,15,East,Cash on Delivery,9.1,181.89,3.0,No,29.04
+1351,2023-07-30,275,Beauty,88.12,4,5,North,Cash on Delivery,7.12,341.98,4.0,Yes,$88.12
+1352,2023-11-17,308,Books,11.11,9,20,East,PayPal,4.64,84.63,4.0,No,£11.11
+1353,2023-09-20,283,Toys,4542.04,8,0,North,Cash on Delivery,6.01,98.33,5.0,No,11.54
+1354,2023-03-25,141,Food & Beverages,29.24,7,10,South,Credit Card,4.35,188.56,,No,$29.24
+1355,2023-02-06,388,Clothing,39.06,5,0,East,Cash on Delivery,12.03,207.33,3.0,No,$39.06
+1356,2023-09-15,141,Clothing,81.67,5,0,South,Credit Card,9.52,417.87,5.0, No,$81.67
+1357,2023-01-14,185,Books,5.6,9,5,East,Cash on Delivery,0.0,47.88,4.0,No,$5.60
+1358,2023-08-27,341,Home & Garden,218.75,3,5,,PayPal,21.96,645.4,3.0,No,$218.75
+1359,2023-12-11,291,Food & Beverages,9.64,10,20,West,Bank Transfer,9.44,86.56,4.0,No,9.64
+1360,2023-08-23,350,Food & Beverages,25.46,7,0,North,PayPal,6.05,184.27,,No,£25.46
+1361,2023-06-17,265,Clothing,55.39,5,5,North,Cash on Delivery,6.66,269.76,4.0,No,$55.39
+1362,2023-09-15,219,Clothing,34.14,4,5,East,Credit Card,9.13,138.86,3.0,No,34.14
+1363,2023-07-12,376,Toys,23.93,4,5,Central,Credit Card,14.56,105.49,5.0,No,$23.93
+1364,2023-08-13,118,Clothing,77.52,4,0,West,Credit Card,14.73,324.81,3.0,No,£77.52
+1365,2023-12-12,356,Toys,30.93,6,10,West,Cash on Delivery,10.53,177.55,3.0,Yes,$30.93
+1366,2023-06-17,174,Home & Garden,187.51,3,15,South,Cash on Delivery,14.25,492.4,3.0,No,$187.51
+1367,2023-12-18,352,Sports,282.08,3,15,South,PayPal,19.16,738.46,4.0,Yes,£282.08
+1368,2023-11-30,143,Electronics,137.23,5,20,East,Cash on Delivery,9.45,558.37,,No,£137.23
+1369,2023-04-07,280,Books,33.67,6,15,North,PayPal,8.42,180.14,5.0,No,£33.67
+1370,2023-02-06,367,Home & Garden,147.5,2,0,North,Cash on Delivery,13.76,308.76,4.0,yes,$147.50
+1371,2023-02-25,252,Books,9.57,8,0,Central,Credit Card,15.1,91.66,4.0,No ,£9.57
+1372,2023-01-10,320,Electronics,154.26,3,5,North,Credit Card,16.48,456.12,,No,$154.26
+1373,2023-02-21,341,Sports,95.53,3,15,North,Credit Card,7.72,251.32,4.0,No,95.53
+1374,2023-09-29,316,Food & Beverages,28.01,5,15,North,Cash on Delivery,8.86,127.9,2.0,No,$28.01
+1375,2023-02-07,379,Clothing,51.6,4,5,Central,Bank Transfer,9.73,205.81,5.0,No,$51.60
+1376,2023-05-24,238,Electronics,638.65,1,15,East,Credit Card,39.02,581.87,4.0,No,$638.65
+1377,2023-11-14,158,Electronics,145.21,3,10,East,Cash on Delivery,10.71,402.78,4.0,Yes,$145.21
+1378,2023-01-12,121,Books,14.91,6,15,Central,Bank Transfer,7.68,83.72,5.0,No,$14.91
+1379,2023-11-07,180,Books,8.02,5,25,South,Credit Card,6.24,36.32,5.0,No,$8.02
+1380,2023-05-10,146,Books,17.99,8,0,East,Bank Transfer,0.0,143.92,4.0,No,$17.99
+1381,2023-03-05,276,Clothing,85.69,5,0,North,Bank Transfer,4.03,432.48,3.0,no,£85.69
+1382,2023-10-03,161,Home & Garden,113.44,3,0,,Cash on Delivery,10.14,350.46,5.0,no,113.44
+1383,2023-09-10,118,Books,4.08,10,0,West,Bank Transfer,10.45,51.25,4.0,No,$4.08
+1384,2023-11-23,118,Home & Garden,154.64,2,20,West,PayPal,16.62,264.04,4.0,No,$154.64
+1385,2023-10-15,348,Beauty,53.91,6,0,South,Credit Card,,326.42,5.0,NO,53.91
+1386,2023-11-04,282,Electronics,367.21,4,15,South,PayPal,20.91,1269.42,4.0,No,$367.21
+1387,2023-05-10,213,Sports,194.78,3,0,East,Cash on Delivery,15.91,600.25,,No,$194.78
+1388,2023-03-31,367,Home & Garden,81.95,5,15,North,Credit Card,10.84,359.13,5.0, No,$81.95
+1389,2023-10-19,124,Home & Garden,196.71,3,5,North,Cash on Delivery,14.79,575.41,4.0,no,$196.71
+1390,2023-11-05,394,Sports,190.61,2,15,North,PayPal,18.0,342.04,4.0,No,190.61
+1391,2023-12-28,291,Sports,43.15,4,10,South,PayPal,8.35,163.69,5.0,no,43.15
+1392,2023-06-26,160,Beauty,50.84,5,15,West,Cash on Delivery,10.3,226.37,3.0,No ,$50.84
+1393,2023-06-12,304,Electronics,233.15,2,15,South,Credit Card,15.82,412.18,4.0, No,233.15
+1394,2023-10-27,326,Electronics,288.02,3,5,North,Credit Card,15.19,836.05,4.0,No,$288.02
+1395,2023-06-01,233,Sports,124.94,3,0,East,Credit Card,10.92,385.74,3.0,No,$124.94
+1396,2023-12-08,361,Books,11.76,7,10,West,PayPal,13.92,88.01,5.0,No,$11.76
+1397,2023-11-18,152,Clothing,39.23,5,10,North,Cash on Delivery,9.02,185.56,,Yes,$39.23
+1398,2023-07-01,190,Electronics,305.17,2,10,North,PayPal,24.46,573.77,3.0,No,£305.17
+1399,2023-10-19,132,Electronics,174.19,2,15,South,Cash on Delivery,12.8,308.92,5.0,No,£174.19
+1400,2023-10-21,165,Food & Beverages,10.27,6,5,East,PayPal,9.55,68.09,4.0,No,$10.27
+1401,2023-02-26,176,Electronics,421.35,3,15,East,Credit Card,25.49,1099.93,3.0, No,$421.35
+1402,2023-11-29,373,Clothing,30.97,3,15,West,Credit Card,15.96,94.93,4.0,No,$30.97
+1403,2023-07-30,125,Clothing,76.75,5,10,Central,PayPal,13.77,359.14,5.0,No,$76.75
+1404,2023-11-10,233,Clothing,69.31,6,20,West,Cash on Delivery,15.59,348.28,4.0,no,$69.31
+1405,2023-05-25,271,Electronics,126.58,3,0,East,Bank Transfer,15.75,395.49,5.0,No ,£126.58
+1406,2023-11-27,368,Books,10.69,5,10,,PayPal,4.95,53.06,,No,£10.69
+1407,2023-06-18,399,Electronics,545.03,2,10,North,Bank Transfer,32.91,1013.96,5.0,No,545.03
+1408,2023-01-06,322,Toys,17.96,6,0,Central,Cash on Delivery,14.76,122.52,5.0,No ,$17.96
+1409,2023-11-30,393,Clothing,43.6,4,10,South,Credit Card,6.78,163.74,4.0,no,£43.60
+1410,2023-02-19,336,Books,18.9,6,5,North,Cash on Delivery,1.98,109.71,4.0,No,£18.90
+1411,2023-05-24,388,Food & Beverages,26.14,7,15,East,PayPal,12.74,168.27,4.0,No,$26.14
+1412,2023-12-15,314,Sports,92.59,5,15,South,Credit Card,8.22,401.73,5.0,No ,$92.59
+1413,2023-12-15,125,Books,11.13,6,20,East,PayPal,6.03,59.45,5.0,Yes,11.13
+1414,2023-08-23,226,Clothing,112.0,2,5,East,PayPal,14.07,226.87,4.0, No,$112.00
+1415,2023-09-11,297,Clothing,9078.9,3,10,South,PayPal,9.74,364.01,5.0,NO,131.21
+1416,2023-07-09,213,Sports,171.3,3,5,West,Credit Card,15.54,503.75,3.0,NO,$171.30
+1417,2023-05-14,189,Beauty,45.22,5,10,South,Credit Card,8.02,211.51,3.0,No,$45.22
+1418,2023-05-28,279,Sports,70.09,4,5,South,Bank Transfer,3.13,269.47,,No,70.09
+1419,2023-09-25,380,Books,9.9,8,5,East,Cash on Delivery,,79.87,4.0,No,£9.90
+1420,2023-10-20,117,Sports,136.35,5,5,East,Bank Transfer,12.55,660.21,5.0,No,£136.35
+1421,2023-11-01,330,Home & Garden,172.58,4,15,West,Credit Card,17.82,604.59,4.0,NO,172.58
+1422,2023-10-31,314,Electronics,604.61,2,5,South,Credit Card,30.6,1179.36,5.0, No,$604.61
+1423,2023-02-19,389,Books,20.77,6,0,East,PayPal,10.82,135.44,4.0,No,£20.77
+1424,2023-07-26,379,Beauty,20.44,6,0,North,Credit Card,6.33,128.97,4.0,No,$20.44
+1425,2023-01-30,325,Electronics,507.63,3,15,Central,PayPal,39.67,1334.13,,No,£507.63
+1426,2023-08-14,265,Sports,63.75,4,0,South,PayPal,7.41,262.41,4.0,NO,63.75
+1427,2023-07-06,164,Clothing,45.39,5,0,East,Cash on Delivery,4.63,231.58,,Yes,£45.39
+1428,2023-11-25,273,Books,17.0,6,20,North,Cash on Delivery,6.66,88.26,5.0,No,£17.00
+1429,2023-06-05,327,Electronics,813.72,2,5,North,Credit Card,45.04,1591.11,4.0,No,$813.72
+1430,2023-03-05,367,Home & Garden,662.89,1,10,East,Credit Card,34.61,631.21,4.0,No,662.89
+1431,2023-03-16,338,Toys,39.73,5,0,West,Cash on Delivery,16.4,215.05,3.0,No,$39.73
+1432,2023-10-23,163,Clothing,50.19,5,15,East,Credit Card,5.64,218.95,3.0,No,$50.19
+1433,2023-09-07,285,Sports,137.17,4,10,Central,Credit Card,11.34,505.15,4.0,No,$137.17
+1434,2023-02-25,208,Toys,45.72,4,10,East,PayPal,11.27,175.86,5.0,No,$45.72
+1435,2023-02-15,102,Food & Beverages,15.05,8,5,East,PayPal,4.24,118.62,3.0,No,£15.05
+1436,2023-10-04,164,Clothing,134.95,3,10,North,Credit Card,9.92,374.28,3.0,No,$134.95
+1437,2023-02-08,138,Home & Garden,157.07,5,0,West,Cash on Delivery,12.56,797.91,4.0,No,$157.07
+1438,2023-11-09,352,Electronics,384.77,1,15,North,Bank Transfer,29.46,356.51,,No,$384.77
+1439,2023-10-06,185,Beauty,60.45,5,0,West,Credit Card,9.15,311.4,3.0,No,$60.45
+1440,2023-02-13,192,Food & Beverages,21.81,6,5,Central,Credit Card,11.27,135.59,3.0,Yes,$21.81
+1441,2023-02-15,386,Books,22.82,5,5,Central,Cash on Delivery,13.88,122.28,3.0,No ,$22.82
+1442,2023-12-27,220,Food & Beverages,12.98,7,15,East,PayPal,6.91,84.14,4.0,No ,£12.98
+1443,2023-06-13,102,Books,11.35,9,0,East,PayPal,5.39,107.54,4.0,No,11.35
+1444,2023-06-11,192,Books,8.65,6,5,,Credit Card,,54.64,4.0,no,8.65
+1445,2023-11-06,140,Electronics,373.73,3,25,North,Credit Card,21.26,862.15,4.0,No,£373.73
+1446,2023-12-14,135,Toys,43.3,2,15,East,Cash on Delivery,7.73,81.34,5.0,No ,£43.30
+1447,2023-12-27,125,Electronics,377.16,2,25,North,Bank Transfer,21.5,587.24,5.0,No,377.16
+1448,2023-10-20,283,Toys,67.76,6,0,East,Credit Card,9.0,415.56,3.0,No,67.76
+1449,2023-06-13,162,Toys,29.25,5,10,North,PayPal,8.51,140.14,4.0,No,$29.25
+1450,2023-02-14,213,Sports,146.69,2,5,North,Credit Card,15.22,293.93,4.0,No,$146.69
+1451,2023-10-27,361,Electronics,173.8,3,0,South,Credit Card,10.01,531.41,4.0,Yes,173.8
+1452,2023-08-17,233,Clothing,45.32,7,0,South,Cash on Delivery,13.86,331.1,,Yes,$45.32
+1453,2023-06-30,373,Clothing,77.87,2,5,East,Bank Transfer,11.2,159.15,4.0,No ,77.87
+1454,2023-11-30,258,Clothing,84.09,3,20,North,PayPal,9.2,211.02,4.0,Yes,$84.09
+1455,2023-03-02,226,Electronics,258.99,4,10,East,,,953.58,4.0,No,£258.99
+1456,2023-07-26,321,Beauty,41.81,7,0,North,Cash on Delivery,14.19,306.86,,No,$41.81
+1457,2023-01-06,124,Books,7.02,8,10,,Cash on Delivery,1.03,51.57,4.0,No,$7.02
+1458,2023-07-16,130,Clothing,46.01,4,5,East,Credit Card,6.62,181.46,4.0,YES,$46.01
+1459,2023-01-29,298,Home & Garden,218.51,5,10,East,Credit Card,8.79,992.08,5.0,no,$218.51
+1460,2023-03-06,256,Home & Garden,186.65,5,5,East,Bank Transfer,14.91,901.5,5.0,no,£186.65
+1461,2023-03-05,338,Books,19.27,7,0,South,PayPal,,141.95,4.0,Yes,$19.27
+1462,2023-09-17,373,Books,15.38,6,5,West,Cash on Delivery,10.65,98.32,4.0,No,£15.38
+1463,2023-10-18,223,Food & Beverages,17.73,6,0,South,Cash on Delivery,3.92,110.3,5.0,No,17.73
+1464,2023-08-26,283,Home & Garden,100.63,4,15,East,Cash on Delivery,3.88,346.02,5.0,No,$100.63
+1465,2023-12-19,260,Beauty,61.46,5,15,East,Credit Card,9.19,270.4,4.0,NO,$61.46
+1466,2023-06-13,395,Food & Beverages,21.81,7,5,North,Cash on Delivery,10.46,155.5,,No,$21.81
+1467,2023-05-11,347,Clothing,70.34,5,5,East,Credit Card,6.74,340.86,4.0,Yes,£70.34
+1468,2023-11-20,373,Beauty,33.31,4,25,East,Cash on Delivery,7.99,107.92,3.0,No,£33.31
+1469,2023-04-18,184,Electronics,102.22,5,10,,Credit Card,5.41,465.4,4.0,No,$102.22
+1470,2023-12-19,333,Toys,50.77,5,15,North,PayPal,8.91,224.68,5.0,No,$50.77
+1471,2023-01-07,185,Home & Garden,110.19,4,10,North,Bank Transfer,9.33,406.01,5.0,No,$110.19
+1472,2023-12-21,164,Food & Beverages,11.48,9,15,Central,Bank Transfer,8.29,96.11,4.0,No,$11.48
+1473,2023-01-22,382,Food & Beverages,24.99,5,5,East,Bank Transfer,,122.67,,No,$24.99
+1474,2023-11-26,106,Toys,24.11,6,10,North,Cash on Delivery,5.02,135.21,3.0,No,$24.11
+1475,2023-08-07,390,Toys,49.83,4,5,South,Bank Transfer,8.64,197.99,5.0,No,$49.83
+1476,2023-12-29,151,Clothing,74.88,3,10,East,PayPal,4.81,206.99,4.0,No,$74.88
+1477,2023-02-08,343,Electronics,422.24,3,20,West,Credit Card,29.92,1043.3,4.0,No,$422.24
+1478,2023-08-16,189,Home & Garden,70.72,7,0,North,Cash on Delivery,8.41,503.45,4.0,No,$70.72
+1479,2023-12-21,213,Electronics,549.91,1,30,North,PayPal,29.2,414.14,4.0,No,549.91
+1480,2023-08-05,169,Sports,119.65,4,5,West,PayPal,21.37,476.04,4.0,Yes,$119.65
+1481,2023-09-10,281,Clothing,45.73,5,5,North,Credit Card,4.73,221.95,4.0,No,$45.73
+1482,2023-10-03,213,Beauty,46.55,5,5,North,Cash on Delivery,5.32,226.43,3.0,No,$46.55
+1483,2023-07-11,299,Books,6.17,9,0,Central,Credit Card,7.37,62.9,5.0,No,6.17
+1484,2023-09-10,105,Toys,35.98,4,0,East,Credit Card,12.19,156.11,5.0,No,$35.98
+1485,2023-08-26,124,Electronics,179.31,3,0,South,PayPal,15.62,553.55,3.0,No,$179.31
+1486,2023-11-29,134,Food & Beverages,8.98,7,15,North,Credit Card,2.64,56.07,4.0,Yes,£8.98
+1487,2023-01-24,232,Food & Beverages,8.25,6,5,North,Credit Card,8.73,55.76,3.0,No,$8.25
+1488,2023-05-10,342,Home & Garden,244.2,4,15,North,PayPal,17.81,848.09,4.0,No ,244.2
+1489,2023-12-15,367,Books,10.95,8,10,West,Credit Card,11.32,90.16,5.0,No,10.95
+1490,2023-11-26,179,Toys,63.15,4,10,South,Credit Card,7.12,234.46,4.0,No,$63.15
+1491,2023-07-11,279,Electronics,229.5,3,10,East,Credit Card,14.23,633.88,,No,229.5
+1492,2023-09-07,329,Books,6.39,10,15,,Cash on Delivery,11.33,65.64,5.0,No,$6.39
+1493,2023-05-08,192,Home & Garden,80.11,4,10,South,Bank Transfer,7.37,295.77,3.0,No,$80.11
+1494,2023-04-04,229,Electronics,556.51,3,10,,PayPal,38.28,1540.86,3.0,No,$556.51
+1495,2023-07-14,270,Clothing,50.88,4,5,East,Credit Card,3.74,197.08,2.0,NO,£50.88
+1496,2023-06-06,142,Electronics,228.07,4,5,Central,Credit Card,26.01,892.68,,No,$228.07
+1497,2023-08-26,111,Electronics,324.99,3,20,West,Credit Card,25.92,805.9,2.0,Yes,$324.99
+1498,2023-02-11,152,Electronics,385.55,3,10,North,Credit Card,25.17,1066.16,4.0,No,$385.55
+1499,2023-12-23,292,Beauty,75.76,3,10,East,Cash on Delivery,11.29,215.84,5.0,No ,$75.76
+1500,2023-12-27,124,Books,30.95,6,15,East,PayPal,4.66,162.5,4.0,No,$30.95
+1501,2023-10-03,162,Beauty,36.2,4,0,Central,PayPal,14.4,159.2,2.0,YES,$36.20
+1502,2023-08-10,209,Home & Garden,72.14,4,15,North,Credit Card,0.48,245.76,4.0,No ,72.14
+1503,2023-05-21,125,Clothing,44.73,4,0,East,Cash on Delivery,5.08,184.0,3.0,NO,44.73
+1504,2023-11-06,163,Books,17.08,5,15,West,Cash on Delivery,8.08,80.67,3.0,No ,£17.08
+1505,2023-09-29,373,Home & Garden,86.47,6,0,South,PayPal,5.56,524.38,5.0,No,£86.47
+1506,2023-03-25,106,Electronics,185.9,4,10,East,Cash on Delivery,13.65,682.89,5.0,No,$185.90
+1507,2023-12-01,298,Books,17.81,8,20,,Bank Transfer,7.05,121.03,3.0,No,17.81
+1508,2023-11-09,223,Clothing,53.68,3,15,South,Credit Card,9.79,146.67,4.0,Yes,£53.68
+1509,2023-12-15,303,Books,15.25,7,15,South,PayPal,6.49,97.23,5.0,No,$15.25
+1510,2023-10-12,281,Sports,71.86,3,10,Central,Bank Transfer,,205.62,5.0,no,£71.86
+1511,2023-09-05,173,Electronics,267.36,2,5,South,PayPal,19.48,527.46,, No,$267.36
+1512,2023-06-28,352,Electronics,188.98,2,0,East,PayPal,14.82,392.78,3.0, No,£188.98
+1513,2023-12-09,256,Toys,45.78,6,10,East,,10.1,257.31,5.0,No ,$45.78
+1514,2023-11-20,345,Home & Garden,234.93,3,30,North,PayPal,19.08,512.43,4.0,no,£234.93
+1515,2023-01-23,229,Electronics,119.19,5,0,East,Cash on Delivery,11.05,607.0,,No ,119.19
+1516,2023-01-14,396,Beauty,27.23,6,10,East,Cash on Delivery,3.67,150.71,4.0,no,£27.23
+1517,2023-06-13,330,Electronics,141.96,6,5,,Bank Transfer,15.14,824.31,4.0,No,$141.96
+1518,2023-11-06,390,Sports,75.86,3,10,East,Credit Card,7.14,211.96,5.0,No,75.86
+1519,2023-12-27,264,Beauty,41.56,6,10,East,Cash on Delivery,,230.55,2.0,No,£41.56
+1520,2023-03-19,252,Clothing,26.64,7,0,North,Cash on Delivery,7.14,193.62,3.0,No ,£26.64
+1521,2023-08-30,323,Electronics,189.21,2,5,Central,PayPal,21.61,381.11,5.0,No,$189.21
+1522,2023-06-15,364,Electronics,181.6,4,0,North,Bank Transfer,13.93,740.33,4.0,No,$181.60
+1523,2023-12-21,389,Clothing,61.01,5,10,West,Bank Transfer,13.1,287.65,4.0,No,61.01
+1524,2023-11-14,206,Electronics,310.58,2,25,South,Credit Card,20.96,486.83,4.0,No,$310.58
+1525,2023-11-13,341,Sports,73.19,3,25,Central,PayPal,12.11,176.79,5.0,NO,$73.19
+1526,2023-07-16,165,Electronics,327.73,2,5,East,Credit Card,18.61,641.3,3.0, No,$327.73
+1527,2023-06-26,274,Books,11.41,9,0,West,Cash on Delivery,5.3,107.99,5.0,No,$11.41
+1528,2023-05-07,159,Beauty,37.83,5,0,North,Cash on Delivery,4.81,193.96,,no,£37.83
+1529,2023-01-29,213,Toys,67.72,5,5,,Credit Card,9.81,331.48,,No,67.72
+1530,2023-11-19,379,Books,29.32,5,20,East,Credit Card,4.36,121.64,5.0, No,$29.32
+1531,2023-11-06,148,Clothing,28.72,5,10,West,Cash on Delivery,10.72,139.96,2.0,No,£28.72
+1532,2023-12-31,293,Books,22.71,7,10,North,PayPal,7.53,150.6,3.0, No,$22.71
+1533,2023-12-30,283,Books,22.51,5,20,Central,Credit Card,12.69,102.73,3.0,No,$22.51
+1534,2023-08-16,141,Home & Garden,78.85,4,5,West,PayPal,10.7,310.33,4.0,No,78.85
+1535,2023-10-25,206,Electronics,451.77,2,5,South,Credit Card,30.58,888.94,,No,451.77
+1536,2023-12-13,276,Food & Beverages,38.12,5,15,West,Credit Card,15.29,177.3,4.0,No,$38.12
+1537,2023-11-16,161,Home & Garden,79.87,4,10,East,Cash on Delivery,5.6,293.13,,No,$79.87
+1538,2023-04-27,341,Electronics,189.62,4,0,East,Cash on Delivery,12.01,770.49,4.0,No,£189.62
+1539,2023-07-09,393,Clothing,91.48,5,10,South,Bank Transfer,13.15,424.81,3.0,No,$91.48
+1540,2023-03-10,168,Home & Garden,160.35,4,10,East,Cash on Delivery,12.58,589.84,3.0,No,160.35
+1541,2023-12-16,161,Toys,38.65,4,15,East,PayPal,0.27,131.68,4.0,No,£38.65
+1542,2023-09-03,242,Sports,124.49,3,15,South,Credit Card,7.03,324.48,3.0,No ,$124.49
+1543,2023-04-20,320,Toys,35.66,6,5,East,PayPal,6.03,209.29,5.0,Yes,$35.66
+1544,2023-09-25,191,Electronics,154.55,4,10,East,Bank Transfer,9.24,565.62,4.0,No,£154.55
+1545,2023-09-07,106,Home & Garden,236.35,2,10,East,Bank Transfer,15.58,441.01,4.0,No,£236.35
+1546,2023-06-07,273,Home & Garden,251.25,3,15,North,PayPal,17.66,658.35,4.0,no,$251.25
+1547,2023-03-03,386,Electronics,267.49,1,20,West,Bank Transfer,27.76,241.75,5.0,Yes,£267.49
+1548,2023-09-25,224,Clothing,53.82,5,0,East,PayPal,6.82,275.92,4.0, Yes,$53.82
+1549,2023-08-05,232,Toys,13.64,9,15,South,PayPal,8.9,113.25,4.0,no,$13.64
+1550,2023-10-26,392,Electronics,387.96,2,15,North,Credit Card,28.68,688.21,4.0,No,387.96
+1551,2023-08-04,308,Books,19.97,5,10,East,Credit Card,10.3,100.16,4.0,No,$19.97
+1552,2023-11-16,314,Clothing,53.32,5,10,West,Credit Card,13.52,253.46,4.0,No,$53.32
+1553,2023-08-15,276,Electronics,526.35,1,15,South,PayPal,25.43,472.83,4.0,No ,£526.35
+1554,2023-08-18,393,Clothing,46.54,4,10,East,Bank Transfer,8.71,176.25,3.0,No,£46.54
+1555,2023-11-22,307,Beauty,57.47,5,10,North,PayPal,11.02,269.64,3.0,No,57.47
+1556,2023-06-23,367,Toys,17.62,6,15,East,Cash on Delivery,5.64,95.5,,No,$17.62
+1557,2023-03-12,310,Beauty,42.83,5,0,Central,,17.38,231.53,3.0,yes,$42.83
+1558,2023-01-15,316,Home & Garden,128.31,4,0,West,PayPal,19.0,532.24,5.0,No,$128.31
+1559,2023-10-21,193,Electronics,335.77,3,10,North,Credit Card,23.49,930.07,5.0,No,$335.77
+1560,2023-09-07,199,Books,12.47,7,5,East,PayPal,8.88,91.81,,NO,12.47
+1561,2023-10-05,335,Home & Garden,131.09,3,5,North,Cash on Delivery,12.55,386.16,3.0,No,$131.09
+1562,2023-04-14,196,Food & Beverages,26.7,6,0,South,Bank Transfer,0.0,160.2,5.0,No,£26.70
+1563,2023-03-13,276,Electronics,241.15,3,20,West,PayPal,20.56,599.32,4.0,No,$241.15
+1564,2023-01-08,181,Home & Garden,62.7,5,0,West,Cash on Delivery,16.73,330.23,5.0,No,$62.70
+1565,2023-06-05,343,Electronics,719.51,2,5,North,Bank Transfer,38.55,1405.62,3.0,NO,$719.51
+1566,2023-08-28,136,Clothing,109.73,3,0,Central,Cash on Delivery,14.82,344.01,4.0,No,£109.73
+1567,2023-06-19,346,Sports,55.03,4,5,East,Credit Card,4.62,213.73,4.0,NO,$55.03
+1568,2023-07-04,287,Home & Garden,197.65,3,15,South,Credit Card,20.23,524.24,3.0,No,$197.65
+1569,2023-11-29,161,Clothing,42.77,4,15,East,PayPal,12.18,157.6,4.0,YES,$42.77
+1570,2023-06-04,273,Home & Garden,159.71,2,10,East,Credit Card,10.33,297.81,5.0,No,$159.71
+1571,2023-08-02,191,Home & Garden,162.19,4,0,East,Cash on Delivery,13.55,662.31,4.0,No,$162.19
+1572,2023-10-29,206,Toys,26.09,6,5,East,Cash on Delivery,4.26,152.97,5.0,No,£26.09
+1573,2023-06-20,213,Food & Beverages,11.94,8,5,East,Credit Card,7.44,98.18,4.0,No,11.94
+1574,2023-09-08,124,Beauty,30.68,5,5,North,Credit Card,8.06,153.79,4.0,No,30.68
+1575,2023-11-19,397,Toys,18.55,7,10,West,Credit Card,13.36,130.22,2.0,No,£18.55
+1576,2023-12-14,116,Clothing,36.29,6,15,East,Cash on Delivery,7.81,192.89,5.0,No,£36.29
+1577,2023-03-18,301,Sports,101.53,4,5,North,Bank Transfer,18.88,404.69,,no,101.53
+1578,2023-12-07,215,Home & Garden,97.88,3,20,West,Cash on Delivery,11.81,246.72,4.0,No,97.88
+1579,2023-07-25,297,Clothing,77.35,4,5,Central,Cash on Delivery,8.74,302.67,,No,£77.35
+1580,2023-05-01,213,Food & Beverages,37.16,5,0,Central,PayPal,10.68,196.48,4.0, No,$37.16
+1581,2023-07-13,303,Electronics,224.47,3,10,South,Credit Card,,617.59,3.0,No,224.47
+1582,2023-12-25,316,Food & Beverages,19.91,4,10,North,PayPal,1.52,73.2,4.0,NO,£19.91
+1583,2023-07-26,308,Home & Garden,179.74,3,10,East,PayPal,10.98,496.28,,No,$179.74
+1584,2023-05-28,138,Books,18.99,8,5,North,Cash on Delivery,3.18,147.5,3.0,No,18.99
+1585,2023-09-12,299,Sports,109.06,3,0,,PayPal,12.59,339.77,5.0,YES,$109.06
+1586,2023-04-24,191,Food & Beverages,25.61,5,15,North,Cash on Delivery,7.84,116.68,4.0,No,£25.61
+1587,2023-02-10,115,Books,19.09,7,5,South,Bank Transfer,4.44,131.39,5.0,No,£19.09
+1588,2023-03-10,232,Books,8.08,8,0,South,Credit Card,4.87,69.51,4.0,No,$8.08
+1589,2023-03-10,233,Electronics,463.29,4,10,South,Credit Card,,1698.69,3.0,No,$463.29
+1590,2023-03-20,249,Books,23.38,5,0,West,Cash on Delivery,8.87,125.77,5.0,NO,$23.38
+1591,2023-03-14,311,Electronics,204.82,4,15,East,PayPal,14.45,710.84,4.0,No,$204.82
+1592,2023-09-14,200,Sports,107.01,4,10,North,Credit Card,11.45,396.69,3.0,NO,$107.01
+1593,2023-04-02,204,Books,21.11,6,15,South,,0.23,107.89,5.0,No,£21.11
+1594,2023-06-03,123,Sports,94.57,4,5,East,Cash on Delivery,2.57,361.94,5.0,No,$94.57
+1595,2023-11-28,306,Electronics,513.0,3,20,North,Credit Card,31.69,1262.89,4.0,No ,$513.00
+1596,2023-07-18,277,Electronics,978.2,3,15,East,PayPal,55.39,2549.8,5.0,NO,£978.20
+1597,2023-09-23,213,Sports,70.88,3,0,East,PayPal,14.74,227.38,4.0,No,$70.88
+1598,2023-03-29,311,Electronics,150.39,4,5,East,Bank Transfer,12.99,584.47,4.0,No,$150.39
+1599,2023-04-06,273,Electronics,349.22,3,10,Central,PayPal,29.92,972.81,3.0,NO,349.22
+1600,2023-01-21,249,Electronics,430.33,3,5,Central,Cash on Delivery,30.93,1257.37,5.0,No,£430.33
+1601,2023-03-27,263,Beauty,38.61,5,5,Central,PayPal,12.82,196.22,3.0,No,$38.61
+1602,2023-05-09,294,Sports,217.15,3,15,North,Credit Card,20.86,574.59,5.0, No,$217.15
+1603,2023-03-31,299,Clothing,28.16,7,10,North,Credit Card,0.04,177.45,3.0,No,$28.16
+1604,2023-02-17,192,Clothing,77.77,4,0,South,Credit Card,10.13,321.21,,No,$77.77
+1605,2023-03-06,144,Clothing,40.63,4,0,West,Cash on Delivery,18.44,180.96,,Yes,$40.63
+1606,2023-07-13,152,Toys,69.3,4,0,Central,Cash on Delivery,14.31,291.51,4.0,NO,$69.30
+1607,2023-04-11,294,Sports,284.35,3,15,West,Credit Card,29.17,754.26,4.0,No,$284.35
+1608,2023-06-09,362,Electronics,204.48,4,5,North,Credit Card,13.34,790.36,5.0,No,$204.48
+1609,2023-07-30,230,Electronics,227.92,4,15,Central,Credit Card,21.3,796.23,,Yes,$227.92
+1610,2023-10-01,156,Electronics,461.08,2,5,South,Credit Card,28.15,904.2,5.0,No,461.08
+1611,2023-01-20,323,Sports,86.52,6,5,North,Credit Card,2.67,495.83,4.0,No,$86.52
+1612,2023-11-03,349,Toys,28.67,6,10,South,PayPal,2.93,157.75,4.0,No,$28.67
+1613,2023-09-10,365,Clothing,55.7,6,10,North,Bank Transfer,4.49,305.27,3.0,No,$55.70
+1614,2023-02-13,287,Electronics,114.89,3,0,East,Credit Card,13.21,357.88,4.0,No,£114.89
+1615,2023-11-22,358,Electronics,297.93,3,20,South,PayPal,22.51,737.54,3.0, No,$297.93
+1616,2023-12-05,105,Beauty,30.69,6,10,East,Cash on Delivery,7.51,173.24,4.0,No,$30.69
+1617,2023-02-01,135,Clothing,42.98,6,10,East,PayPal,9.62,241.71,3.0,No,$42.98
+1618,2023-05-08,132,Toys,60.37,5,10,West,PayPal,12.53,284.19,3.0,No,$60.37
+1619,2023-11-05,314,Books,8.0,9,10,East,Cash on Delivery,9.01,73.81,3.0,No,$8.00
+1620,2023-10-19,124,Home & Garden,210.24,3,15,South,PayPal,15.54,551.65,4.0,No,$210.24
+1621,2023-04-03,257,Clothing,47.84,4,5,West,Bank Transfer,12.57,194.36,3.0,No ,47.84
+1622,2023-04-12,252,Electronics,260.84,3,5,Central,Credit Card,22.25,765.64,5.0,Yes,260.84
+1623,2023-06-11,201,Books,22.27,7,5,North,Cash on Delivery,8.17,156.27,4.0,no,22.27
+1624,2023-07-22,361,Toys,34.77,5,0,East,Cash on Delivery,5.47,179.32,3.0,No,34.77
+1625,2023-09-07,156,Books,19.95,7,10,South,PayPal,8.93,134.62,,No,19.95
+1626,2023-06-11,213,Books,24.34,7,10,North,Credit Card,2.82,156.16,4.0, No,$24.34
+1627,2023-07-14,333,Electronics,254.2,2,5,East,Credit Card,14.41,497.39,4.0,Yes,$254.20
+1628,2023-10-18,116,Beauty,31.91,4,5,West,Credit Card,13.66,134.92,4.0,No,£31.91
+1629,2023-01-19,303,Toys,17.05,6,10,North,Cash on Delivery,5.59,97.66,5.0,No,$17.05
+1630,2023-04-29,342,Clothing,36.4,5,15,West,Credit Card,10.46,165.16,3.0,No,$36.40
+1631,2023-10-08,380,Beauty,189.33,3,5,West,Credit Card,22.14,561.73,5.0,No,£189.33
+1632,2023-11-27,363,Books,27.95,7,25,Central,Cash on Delivery,9.58,156.32,5.0,No,27.95
+1633,2023-08-02,206,Books,7.63,9,5,South,PayPal,4.78,70.02,4.0,No,7.63
+1634,2023-08-09,281,Sports,54.2,5,0,Central,Bank Transfer,16.91,287.91,5.0,No,$54.20
+1635,2023-03-01,125,Toys,37.32,4,10,South,Cash on Delivery,11.48,145.83,4.0,No,$37.32
+1636,2023-07-08,185,Sports,138.05,2,5,East,Credit Card,16.62,278.92,4.0,No,$138.05
+1637,2023-08-09,132,Electronics,394.74,3,10,North,PayPal,23.89,1089.69,5.0,No,394.74
+1638,2023-04-25,204,Clothing,48.42,3,5,North,Cash on Delivery,11.11,149.11,,No,48.42
+1639,2023-05-05,363,Food & Beverages,16.59,7,10,East,PayPal,,107.5,4.0,No,$16.59
+1640,2023-06-14,213,Clothing,64.8,4,10,South,Credit Card,5.52,238.8,3.0,NO,$64.80
+1641,2023-01-11,276,Clothing,57.41,8,5,South,PayPal,0.82,437.14,3.0,YES,$57.41
+1642,2023-05-25,233,Home & Garden,46.15,7,0,North,Cash on Delivery,12.33,335.38,4.0,no,$46.15
+1643,2023-04-13,244,Home & Garden,124.8,3,5,East,PayPal,8.65,364.33,5.0,No,$124.80
+1644,2023-05-27,392,Books,9.8,7,5,,Credit Card,5.11,70.28,5.0,No,9.8
+1645,2023-03-06,196,Beauty,47.3,6,0,West,Cash on Delivery,9.63,293.43,4.0,No,$47.30
+1646,2023-11-26,292,Clothing,244.68,5,25,North,,19.32,936.87,5.0, No,$244.68
+1647,2023-08-29,232,Electronics,360.51,1,10,North,PayPal,21.9,346.36,4.0, No,$360.51
+1648,2023-09-27,123,Electronics,256.47,1,5,South,PayPal,13.91,257.56,5.0,No,£256.47
+1649,2023-10-31,256,Food & Beverages,28.01,5,0,East,Cash on Delivery,7.73,147.78,4.0,No,$28.01
+1650,2023-07-28,341,Books,19.09,7,0,South,Cash on Delivery,1.65,135.28,4.0,No,$19.09
+1651,2023-02-16,133,Clothing,67.86,5,15,South,Bank Transfer,5.88,294.29,4.0,No,$67.86
+1652,2023-08-10,124,Toys,39.73,6,0,Central,Cash on Delivery,5.67,244.05,4.0,No,£39.73
+1653,2023-08-27,152,Food & Beverages,49.4,3,0,East,Credit Card,3.2,151.4,3.0,no,49.4
+1654,2023-10-18,327,Food & Beverages,10.04,5,5,North,Cash on Delivery,6.04,53.73,5.0,No,$10.04
+1655,2023-07-02,315,Food & Beverages,22.39,7,0,South,Cash on Delivery,0.23,156.96,3.0,No,£22.39
+1656,2023-03-09,276,Clothing,34.61,4,0,West,Credit Card,7.29,145.73,3.0,No,$34.61
+1657,2023-05-11,249,Toys,38.72,3,0,South,Bank Transfer,6.93,123.09,5.0,No,£38.72
+1658,2023-06-09,367,Home & Garden,88.44,4,5,North,Credit Card,7.79,343.86,5.0,No,$88.44
+1659,2023-09-16,327,Food & Beverages,14.34,8,5,West,Cash on Delivery,16.69,125.67,2.0,No,£14.34
+1660,2023-08-22,341,Sports,90.6,4,0,East,Bank Transfer,15.03,377.43,,No,$90.60
+1661,2023-06-07,341,Toys,47.78,4,5,East,Credit Card,4.79,186.35,3.0,No ,$47.78
+1662,2023-12-27,296,Sports,166.2,3,25,North,Cash on Delivery,14.98,388.93,3.0,No ,$166.20
+1663,2023-09-02,244,Electronics,160.92,3,0,North,Credit Card,15.29,498.05,1.0,No,$160.92
+1664,2023-04-23,361,Books,15.42,5,0,East,Cash on Delivery,3.98,81.08,4.0,No,$15.42
+1665,2023-02-25,379,Beauty,30.39,5,0,North,Bank Transfer,2.03,153.98,3.0, No,$30.39
+1666,2023-03-20,109,Beauty,23.1,6,5,East,PayPal,6.12,137.79,4.0,No,23.1
+1667,2023-04-26,121,Electronics,269.15,3,15,East,Credit Card,,704.27,3.0,Yes,£269.15
+1668,2023-03-24,386,Electronics,257.12,3,5,South,Credit Card,16.55,749.34,4.0,No,$257.12
+1669,2023-04-04,190,Electronics,1000.0,1,15,Central,,61.33,911.33,,No,"$1,000.00"
+1670,2023-05-11,362,Sports,130.38,3,0,West,PayPal,,405.41,5.0,No,130.38
+1671,2023-03-29,223,Toys,14.73,5,5,East,Credit Card,2.28,72.25,5.0,No,£14.73
+1672,2023-11-28,140,Clothing,41.47,5,20,North,Credit Card,7.4,173.28,4.0,No,$41.47
+1673,2023-02-12,125,Books,25.0,7,0,North,Credit Card,7.41,182.41,4.0,NO,$25.00
+1674,2023-08-06,152,Food & Beverages,50.19,3,5,East,Bank Transfer,3.98,147.02,5.0,no,£50.19
+1675,2023-06-25,182,Sports,47.51,4,0,North,Cash on Delivery,10.16,200.2,3.0,No,$47.51
+1676,2023-12-26,256,Books,5.86,9,20,Central,Credit Card,4.98,47.17,,No,$5.86
+1677,2023-03-03,311,Books,38.23,6,0,North,Cash on Delivery,5.18,234.56,4.0,No,$38.23
+1678,2023-06-21,397,Books,18.23,6,10,,Credit Card,5.14,103.58,5.0, yes,18.23
+1679,2023-12-21,235,Clothing,35.63,4,10,South,Cash on Delivery,4.87,133.14,3.0,no,$35.63
+1680,2023-11-20,265,Books,19.6,4,20,East,Cash on Delivery,4.28,67.0,4.0,Yes,$19.60
+1681,2023-11-07,267,Sports,28.11,6,10,North,Cash on Delivery,12.02,163.81,3.0,No,$28.11
+1682,2023-05-01,273,Food & Beverages,17.7,8,10,South,Cash on Delivery,3.33,130.77,5.0,NO,£17.70
+1683,2023-03-28,265,Books,17.67,7,0,South,Cash on Delivery,13.21,136.9,5.0,No,£17.67
+1684,2023-09-24,102,Toys,46.57,5,15,West,Cash on Delivery,13.64,211.56,5.0, No,$46.57
+1685,2023-12-08,100,Electronics,180.7,3,10,North,PayPal,14.31,502.2,3.0,No,$180.70
+1686,2023-08-17,133,Home & Garden,146.13,3,0,Central,Credit Card,18.74,457.13,4.0,NO,$146.13
+1687,2023-08-22,135,Electronics,188.87,2,5,West,Credit Card,27.03,385.88,,No,188.87
+1688,2023-05-09,311,Clothing,62.49,5,0,South,Credit Card,5.14,317.59,4.0, yes,62.49
+1689,2023-10-25,164,Sports,67.11,4,0,West,PayPal,9.99,278.43,3.0,No,$67.11
+1690,2023-04-04,367,Beauty,35.33,5,15,North,Credit Card,4.5,154.65,3.0, yes,£35.33
+1691,2023-05-26,379,Electronics,182.34,2,15,Central,Credit Card,19.21,329.19,4.0,No,$182.34
+1692,2023-06-30,394,Home & Garden,193.87,4,0,East,PayPal,9.52,785.0,4.0,No,$193.87
+1693,2023-07-31,381,Toys,45.06,5,15,South,PayPal,7.32,198.82,,NO,$45.06
+1694,2023-04-25,189,Clothing,48.91,4,5,South,Cash on Delivery,12.53,198.39,4.0,No,48.91
+1695,2023-03-04,263,Books,15.29,8,0,North,Cash on Delivery,6.22,128.54,,NO,£15.29
+1696,2023-09-04,159,Sports,50.89,4,10,Central,Bank Transfer,11.67,194.87,4.0,No,$50.89
+1697,2023-05-13,341,Books,12.91,6,5,North,Cash on Delivery,3.79,77.38,4.0,No,£12.91
+1698,2023-08-25,367,Electronics,292.56,2,20,East,PayPal,22.32,490.42,3.0, yes,£292.56
+1699,2023-03-21,355,Clothing,203.92,1,5,South,Credit Card,12.72,206.44,4.0, No,$203.92
+1700,2023-07-21,233,Toys,16.82,7,5,Central,Credit Card,16.38,128.23,4.0,No,$16.82
+1701,2023-08-09,323,Books,31.19,4,0,North,Cash on Delivery,12.36,137.12,3.0,No,$31.19
+1702,2023-01-27,133,Electronics,493.84,1,5,East,Credit Card,30.46,499.61,5.0,No,$493.84
+1703,2023-05-31,119,Toys,33.75,3,0,East,Credit Card,6.65,107.9,,No,$33.75
+1704,2023-03-12,322,Electronics,722.77,2,20,East,PayPal,44.23,1200.66,4.0,No,£722.77
+1705,2023-02-02,233,Sports,126.47,3,10,North,Credit Card,14.61,356.08,,No,$126.47
+1706,2023-12-28,399,Clothing,66.81,4,20,North,PayPal,5.92,219.71,, No,£66.81
+1707,2023-05-25,133,Beauty,42.2,4,5,North,,5.53,165.89,4.0,No,42.2
+1708,2023-11-05,356,Clothing,101.4,3,10,East,Credit Card,6.1,279.88,3.0,No,$101.40
+1709,2023-04-30,256,Clothing,8228.5,4,0,North,Credit Card,10.99,391.63,,No ,$95.16
+1710,2023-09-28,346,Electronics,219.41,2,5,East,Credit Card,17.97,434.85,5.0,No,£219.41
+1711,2023-10-22,343,Clothing,28.44,6,0,North,Cash on Delivery,2.37,173.01,3.0,No,$28.44
+1712,2023-08-30,373,Food & Beverages,15.96,6,10,West,Cash on Delivery,9.43,95.61,3.0,No,£15.96
+1713,2023-07-17,196,Beauty,29.05,6,5,Central,PayPal,7.41,173.0,2.0,No ,$29.05
+1714,2023-06-25,384,Clothing,53.28,6,0,East,Cash on Delivery,4.97,324.65,4.0,No,53.28
+1715,2023-06-04,152,Home & Garden,259.92,3,5,South,Credit Card,19.65,760.42,4.0,No,£259.92
+1716,2023-12-08,127,Sports,83.54,4,10,North,Credit Card,6.98,307.72,,No,$83.54
+1717,2023-11-11,233,Food & Beverages,17.29,7,15,North,Credit Card,4.96,107.84,4.0,No ,£17.29
+1718,2023-12-20,346,Books,15.44,6,25,South,Cash on Delivery,0.89,70.37,5.0,No ,$15.44
+1719,2023-03-08,252,Home & Garden,213.97,3,10,,Credit Card,16.26,593.98,4.0, No,£213.97
+1720,2023-10-13,346,Home & Garden,45.52,4,10,East,Cash on Delivery,7.14,171.01,5.0,no,£45.52
+1721,2023-12-11,316,Sports,77.53,4,15,Central,Bank Transfer,11.69,275.29,4.0,No,$77.53
+1722,2023-04-02,165,Electronics,333.43,3,5,South,PayPal,21.1,971.38,5.0,No ,$333.43
+1723,2023-02-04,384,Books,27.33,5,0,East,Cash on Delivery,6.91,143.56,3.0,Yes,$27.33
+1724,2023-10-17,123,Clothing,43.01,4,10,East,Cash on Delivery,4.71,159.55,4.0,NO,$43.01
+1725,2023-08-23,368,Toys,11.48,6,10,East,PayPal,1.15,63.14,2.0,Yes,$11.48
+1726,2023-11-14,199,Electronics,408.97,1,15,South,Credit Card,,378.49,4.0, No,$408.97
+1727,2023-03-15,259,Books,10.92,6,5,East,Cash on Delivery,3.65,65.89,4.0,No,$10.92
+1728,2023-11-02,233,Home & Garden,77.23,4,15,East,PayPal,8.57,271.15,4.0,no,$77.23
+1729,2023-04-09,157,Books,10.98,6,5,East,Credit Card,8.58,71.17,,No,£10.98
+1730,2023-03-25,213,Electronics,273.56,3,20,Central,Credit Card,34.27,690.81,5.0,No,$273.56
+1731,2023-03-25,163,Books,11.09,7,5,South,Bank Transfer,1.82,75.57,4.0,No,$11.09
+1732,2023-11-07,164,Books,4.98,7,15,North,Bank Transfer,6.6,36.23,4.0,No,$4.98
+1733,2023-09-23,161,Books,23.49,6,0,East,Credit Card,4.05,144.99,4.0,No,23.49
+1734,2023-08-05,256,Books,28.37,6,0,East,Cash on Delivery,4.8,175.02,5.0,No ,£28.37
+1735,2023-06-07,341,Sports,9408.15,2,0,North,Bank Transfer,10.11,300.97,,No,$145.43
+1736,2023-11-23,278,Toys,16.61,7,10,West,Bank Transfer,7.45,112.09,5.0,No,$16.61
+1737,2023-06-19,367,Clothing,49.73,4,10,Central,Cash on Delivery,12.36,191.39,4.0,Yes,$49.73
+1738,2023-11-07,294,Toys,29.24,6,20,Central,Cash on Delivery,7.04,147.39,4.0,No,$29.24
+1739,2023-07-05,307,Home & Garden,188.87,2,0,North,Credit Card,17.28,395.02,2.0, No,$188.87
+1740,2023-06-14,301,Electronics,419.03,1,15,West,Credit Card,31.12,387.3,3.0,no,$419.03
+1741,2023-07-14,239,Electronics,207.82,3,5,East,PayPal,16.66,608.95,4.0, No,£207.82
+1742,2023-05-17,307,Clothing,57.3,4,0,East,Bank Transfer,6.47,235.67,2.0,No,$57.30
+1743,2023-10-18,124,Toys,36.87,5,0,East,Credit Card,5.74,190.09,3.0,No,$36.87
+1744,2023-07-29,357,Sports,217.43,2,5,West,Cash on Delivery,21.73,434.85,3.0, yes,$217.43
+1745,2023-04-21,335,Toys,41.72,4,0,East,Bank Transfer,3.59,170.47,4.0,No ,$41.72
+1746,2023-11-28,179,Books,22.26,6,15,South,PayPal,5.04,118.57,5.0,No,22.26
+1747,2023-06-16,329,Home & Garden,145.99,3,5,East,Credit Card,9.72,425.79,5.0,No,$145.99
+1748,2023-08-12,104,Electronics,607.29,2,20,East,Credit Card,32.69,1004.35,4.0, No,607.29
+1749,2023-11-30,169,Clothing,67.51,4,10,North,Bank Transfer,2.05,245.09,3.0,No,$67.51
+1750,2023-09-09,124,Home & Garden,91.02,5,0,Central,Cash on Delivery,18.57,473.67,,NO,$91.02
+1751,2023-03-05,335,Electronics,605.14,1,5,East,Credit Card,33.2,608.08,3.0,No,$605.14
+1752,2023-12-11,323,Clothing,77.97,5,15,East,Cash on Delivery,12.39,343.76,3.0,NO,£77.97
+1753,2023-09-10,341,Books,12.02,8,0,North,Cash on Delivery,8.81,104.97,3.0,No,$12.02
+1754,2023-05-30,100,Sports,82.62,4,10,East,PayPal,5.27,302.7,,No ,82.62
+1755,2023-03-15,260,Beauty,50.26,4,5,North,Bank Transfer,4.25,195.24,3.0,No,$50.26
+1756,2023-11-01,311,Beauty,54.63,4,15,North,PayPal,15.41,201.15,4.0,No,$54.63
+1757,2023-09-07,152,Books,16.56,7,5,East,Cash on Delivery,11.08,121.2,4.0,No,16.56
+1758,2023-08-09,298,Home & Garden,163.58,2,0,South,Credit Card,13.08,340.24,4.0,No,163.58
+1759,2023-11-27,129,Books,35.09,4,10,East,Cash on Delivery,7.53,133.85,5.0,No ,$35.09
+1760,2023-10-31,160,Toys,50.12,4,0,North,Credit Card,5.61,206.09,3.0,No,$50.12
+1761,2023-03-20,253,Electronics,330.0,4,10,South,Bank Transfer,22.8,1210.8,4.0,No,$330.00
+1762,2023-05-21,298,Home & Garden,224.15,3,5,North,Bank Transfer,14.06,652.89,4.0,No,$224.15
+1763,2023-04-27,148,Food & Beverages,10.54,6,0,Central,PayPal,4.43,67.67,4.0,No,£10.54
+1764,2023-10-17,161,Home & Garden,170.82,3,15,East,Credit Card,9.58,445.17,5.0,No,170.82
+1765,2023-01-18,164,Books,37.07,4,0,East,Bank Transfer,6.92,155.2,5.0,No,$37.07
+1766,2023-08-21,176,Books,13.45,6,10,South,Cash on Delivery,2.28,74.91,3.0,No,$13.45
+1767,2023-10-23,174,Electronics,196.36,4,10,North,Credit Card,14.62,721.52,4.0, No,$196.36
+1768,2023-11-22,224,Clothing,39.7,4,10,Central,Cash on Delivery,8.76,151.68,4.0,No,$39.70
+1769,2023-06-02,298,Clothing,31.9,7,0,South,PayPal,4.25,227.55,3.0,No,$31.90
+1770,2023-11-08,235,Electronics,202.63,4,15,South,Credit Card,17.69,706.63,,No,$202.63
+1771,2023-03-02,334,Electronics,249.27,4,10,East,Credit Card,18.21,915.58,4.0,Yes,$249.27
+1772,2023-11-15,314,Food & Beverages,8.75,7,15,North,Credit Card,5.41,57.47,5.0,No,$8.75
+1773,2023-03-09,141,Clothing,55.43,4,10,West,Bank Transfer,15.41,214.96,2.0,Yes,$55.43
+1774,2023-06-20,121,Books,23.55,4,15,East,Cash on Delivery,,87.69,,Yes,$23.55
+1775,2023-11-02,363,Clothing,34.93,5,15,South,,11.09,159.54,3.0,NO,34.93
+1776,2023-03-19,125,Beauty,92.63,4,0,North,PayPal,8.25,378.77,4.0,Yes,$92.63
+1777,2023-04-20,150,Clothing,71.0,5,0,North,Credit Card,,362.26,2.0,no,$71.00
+1778,2023-10-11,107,Home & Garden,234.38,2,15,West,PayPal,17.82,416.27,4.0,No,$234.38
+1779,2023-10-10,293,Food & Beverages,12.71,7,0,East,Credit Card,4.35,93.32,3.0,No,$12.71
+1780,2023-09-14,280,Food & Beverages,27.08,5,0,North,Cash on Delivery,9.25,144.65,3.0,NO,£27.08
+1781,2023-10-02,397,Electronics,173.78,2,10,North,Cash on Delivery,17.59,330.39,3.0,Yes,$173.78
+1782,2023-08-12,367,Toys,45.78,5,5,East,Credit Card,10.17,227.62,4.0,No ,$45.78
+1783,2023-04-29,230,Home & Garden,152.56,3,15,East,Bank Transfer,7.25,396.28,5.0,No,$152.56
+1784,2023-06-03,215,Home & Garden,184.61,3,5,South,Credit Card,17.48,543.62,4.0,No,184.61
+1785,2023-04-02,196,Electronics,166.66,3,0,South,PayPal,7.82,507.8,,No,$166.66
+1786,2023-12-01,152,Electronics,191.76,2,25,North,Credit Card,17.28,304.92,5.0,No,$191.76
+1787,2023-08-26,143,Sports,141.54,3,0,East,PayPal,10.97,435.59,,No ,$141.54
+1788,2023-06-22,142,Home & Garden,87.14,4,0,Central,Credit Card,16.46,365.02,4.0,No,$87.14
+1789,2023-07-14,138,Home & Garden,176.49,3,5,North,PayPal,9.83,512.83,5.0,No,£176.49
+1790,2023-12-14,177,Sports,53.01,4,10,East,PayPal,11.16,202.0,3.0,No,$53.01
+1791,2023-03-21,200,Toys,44.83,5,5,South,PayPal,2.85,215.79,4.0,No,$44.83
+1792,2023-08-27,387,Electronics,161.99,5,0,South,Bank Transfer,11.09,821.04,,No ,$161.99
+1793,2023-07-31,280,Books,19.77,6,5,South,Cash on Delivery,2.99,115.68,5.0,No ,$19.77
+1794,2023-09-04,397,Electronics,410.18,3,5,,Credit Card,25.25,1194.26,4.0,No,$410.18
+1795,2023-01-10,216,Toys,20.7,5,10,East,Credit Card,6.32,99.47,4.0,No,20.7
+1796,2023-11-21,244,Sports,140.47,4,20,East,Credit Card,17.44,466.94,3.0, No,$140.47
+1797,2023-12-09,206,Beauty,49.36,4,10,South,Cash on Delivery,15.47,193.17,4.0,No ,$49.36
+1798,2023-08-20,160,Electronics,229.15,1,5,North,PayPal,16.75,234.44,3.0,No,$229.15
+1799,2023-10-03,146,Electronics,181.18,2,0,North,PayPal,17.41,379.77,4.0,No,$181.18
+1800,2023-12-05,382,Clothing,20.62,7,10,East,Credit Card,6.73,136.64,4.0,No,$20.62
+1801,2023-10-06,397,Clothing,65.51,5,10,,PayPal,9.77,304.56,4.0,No,$65.51
+1802,2023-03-20,120,Clothing,25.15,6,10,East,PayPal,5.23,141.04,3.0,YES,25.15
+1803,2023-08-23,152,Food & Beverages,18.53,5,0,South,Cash on Delivery,6.51,99.16,2.0,No,£18.53
+1804,2023-09-03,233,Clothing,48.21,4,0,,Cash on Delivery,9.02,201.86,5.0,No,£48.21
+1805,2023-06-30,161,Clothing,77.24,4,0,East,Credit Card,7.13,316.09,5.0,Yes,77.24
+1806,2023-10-15,213,Toys,25.22,6,5,South,Cash on Delivery,6.03,149.78,,No,$25.22
+1807,2023-12-09,141,Home & Garden,118.74,2,10,North,Credit Card,10.76,224.49,4.0,No,$118.74
+1808,2023-12-06,242,Toys,42.29,4,25,South,Bank Transfer,9.59,136.46,4.0, No,42.29
+1809,2023-07-10,189,Electronics,354.71,3,15,East,Bank Transfer,19.54,924.05,4.0,Yes,$354.71
+1810,2023-03-03,213,Home & Garden,163.98,4,0,East,PayPal,13.04,668.96,5.0,No,$163.98
+1811,2023-12-26,132,Electronics,379.33,1,20,South,Credit Card,29.7,333.16,,No,$379.33
+1812,2023-11-13,233,Electronics,139.21,3,25,East,Credit Card,15.45,328.67,3.0,No,$139.21
+1813,2023-03-08,396,Food & Beverages,25.79,6,5,North,Cash on Delivery,10.34,157.34,3.0,No,25.79
+1814,2023-12-05,208,Electronics,407.49,3,15,North,PayPal,25.45,1064.55,5.0,No,$407.49
+1815,2023-11-21,363,Books,9.02,8,10,North,Bank Transfer,6.41,71.35,5.0,No,$9.02
+1816,2023-08-04,352,Home & Garden,123.92,4,10,West,,19.2,465.31,5.0,No,£123.92
+1817,2023-08-29,386,Clothing,53.93,4,5,North,Credit Card,12.38,217.31,4.0,No,$53.93
+1818,2023-06-21,338,Food & Beverages,16.52,5,5,North,Cash on Delivery,0.0,78.47,4.0, No,$16.52
+1819,2023-01-28,299,Electronics,354.5,2,15,South,PayPal,18.78,621.43,,No,354.5
+1820,2023-05-30,357,Sports,214.79,4,15,North,Credit Card,19.67,749.96,4.0,No,$214.79
+1821,2023-11-04,125,Beauty,74.43,6,25,East,,7.89,342.83,4.0,no,74.43
+1822,2023-01-03,247,Books,7.78,9,0,North,Cash on Delivery,3.37,73.39,4.0, No,$7.78
+1823,2023-05-30,397,Beauty,59.14,5,5,North,Credit Card,4.19,285.1,4.0,No,59.14
+1824,2023-06-21,330,Electronics,583.04,3,15,East,Credit Card,32.49,1519.24,3.0,No,$583.04
+1825,2023-08-10,388,Home & Garden,169.87,3,10,South,PayPal,9.29,467.94,5.0,No,$169.87
+1826,2023-12-04,335,Clothing,94.9,4,15,East,Bank Transfer,16.02,338.68,, Yes,£94.90
+1827,2023-06-03,363,Sports,287.18,4,5,East,PayPal,19.29,1110.57,5.0,No,$287.18
+1828,2023-06-03,312,Beauty,72.3,3,10,South,Cash on Delivery,8.44,203.65,5.0,Yes,$72.30
+1829,2023-10-15,324,Clothing,62.3,6,10,East,PayPal,9.88,346.3,,No,62.3
+1830,2023-07-10,269,Sports,177.06,3,0,North,Credit Card,16.74,547.92,4.0,NO,$177.06
+1831,2023-04-18,377,Electronics,322.54,4,10,East,Cash on Delivery,23.96,1185.1,4.0,yes,$322.54
+1832,2023-07-10,346,Books,15.18,5,0,South,Bank Transfer,8.98,84.88,4.0,No,$15.18
+1833,2023-03-15,352,Home & Garden,117.44,4,0,South,PayPal,8.98,478.74,4.0,No,$117.44
+1834,2023-03-31,303,Beauty,94.69,3,0,East,Bank Transfer,8.84,292.91,5.0, No,$94.69
+1835,2023-07-28,199,Books,9.96,6,5,West,Cash on Delivery,,69.58,5.0,No,$9.96
+1836,2023-06-28,118,Clothing,118.33,4,5,Central,Credit Card,14.33,463.98,5.0,No,$118.33
+1837,2023-12-03,381,Electronics,385.18,4,20,East,PayPal,24.24,1256.82,5.0,YES,$385.18
+1838,2023-06-09,281,Electronics,149.03,2,5,South,Cash on Delivery,13.65,296.81,4.0, No,£149.03
+1839,2023-08-25,196,Clothing,66.1,3,10,North,PayPal,10.66,189.13,1.0, No,$66.10
+1840,2023-09-11,151,Clothing,19.25,6,0,South,Bank Transfer,0.63,116.13,4.0,No,$19.25
+1841,2023-01-07,346,Food & Beverages,24.15,6,0,East,Credit Card,8.35,153.25,3.0, No,$24.15
+1842,2023-09-22,350,Books,23.35,6,10,South,Credit Card,5.47,131.56,3.0,no,$23.35
+1843,2023-03-31,342,Books,11.15,8,0,Central,PayPal,12.68,101.88,4.0,No,11.15
+1844,2023-12-18,297,Electronics,319.12,3,30,South,Credit Card,23.29,693.44,4.0,No,$319.12
+1845,2023-03-19,214,Food & Beverages,46.93,7,10,South,Cash on Delivery,12.17,307.83,4.0,no,£46.93
+1846,2023-06-26,199,Sports,81.54,4,5,South,Bank Transfer,13.14,322.99,3.0, No,81.54
+1847,2023-02-15,102,Electronics,176.68,3,15,West,Bank Transfer,22.87,473.4,3.0,No,£176.68
+1848,2023-12-30,349,Sports,220.26,1,15,East,PayPal,20.34,207.56,4.0,No,$220.26
+1849,2023-07-29,130,Books,40.02,5,0,East,Credit Card,7.88,207.98,5.0,No ,40.02
+1850,2023-08-30,293,Electronics,300.55,2,10,South,,20.12,561.11,5.0,No,$300.55
+1851,2023-02-04,262,Home & Garden,232.15,4,5,West,Credit Card,24.23,906.4,4.0,No,$232.15
+1852,2023-10-19,270,Home & Garden,273.8,3,20,North,Credit Card,20.89,678.01,3.0,No,$273.80
+1853,2023-04-13,379,Electronics,206.96,2,5,West,Credit Card,19.42,412.64,4.0,No,$206.96
+1854,2023-11-28,116,Beauty,34.0,5,15,East,Cash on Delivery,7.91,152.41,4.0,No ,$34.00
+1855,2023-04-11,333,Food & Beverages,32.69,6,5,South,Cash on Delivery,6.53,192.86,5.0,No,$32.69
+1856,2023-04-05,121,Sports,243.83,4,10,East,Credit Card,14.63,892.42,,Yes,£243.83
+1857,2023-01-19,118,Home & Garden,185.51,4,0,East,Cash on Delivery,18.15,760.19,4.0,No,$185.51
+1858,2023-07-18,233,Home & Garden,90.17,5,0,North,Credit Card,9.67,460.52,3.0,NO,$90.17
+1859,2023-08-20,124,Sports,283.58,3,15,,Credit Card,30.33,753.46,3.0,Yes,£283.58
+1860,2023-02-03,338,Books,11.5,8,0,South,Cash on Delivery,,92.7,5.0,No,$11.50
+1861,2023-10-27,270,Electronics,253.72,4,15,South,Bank Transfer,16.02,878.67,4.0,YES,$253.72
+1862,2023-07-11,115,Books,17.8,5,5,North,Cash on Delivery,5.99,90.54,4.0, No,17.8
+1863,2023-08-06,119,Toys,63.8,4,10,South,PayPal,11.6,241.28,,No,$63.80
+1864,2023-07-06,289,Home & Garden,214.57,2,15,East,Bank Transfer,16.93,381.7,4.0,No,$214.57
+1865,2023-06-22,341,Electronics,369.15,3,5,South,PayPal,24.39,1076.47,4.0,No,£369.15
+1866,2023-08-18,235,Toys,36.98,6,5,East,Cash on Delivery,3.47,214.26,5.0,No,36.98
+1867,2023-03-22,275,Clothing,56.21,4,10,South,PayPal,4.34,206.7,3.0, No,56.21
+1868,2023-04-02,341,Clothing,72.7,2,5,Central,Cash on Delivery,14.6,152.73,,Yes,72.7
+1869,2023-11-19,288,Electronics,84.69,4,25,East,Cash on Delivery,5.14,259.21,4.0,No,£84.69
+1870,2023-12-13,174,Clothing,47.42,6,15,West,Credit Card,10.78,252.62,2.0,Yes,$47.42
+1871,2023-06-12,289,Toys,33.1,6,0,North,Cash on Delivery,8.16,206.76,,YES,$33.10
+1872,2023-05-06,293,Books,8.44,8,0,South,Bank Transfer,2.48,70.0,4.0,No,8.44
+1873,2023-09-15,316,Clothing,66.72,4,15,South,PayPal,13.15,240.0,5.0,Yes,$66.72
+1874,2023-06-24,291,Food & Beverages,15.95,5,0,East,Cash on Delivery,9.47,89.22,4.0,No,$15.95
+1875,2023-01-13,392,Food & Beverages,42.5,5,10,West,Credit Card,7.41,198.66,5.0,No,42.5
+1876,2023-03-22,163,Food & Beverages,38.79,4,10,North,Cash on Delivery,4.14,143.78,3.0,No,$38.79
+1877,2023-10-09,384,Clothing,43.57,7,0,North,Cash on Delivery,0.32,305.31,5.0,YES,$43.57
+1878,2023-09-20,273,Home & Garden,129.83,4,0,West,Credit Card,14.14,533.46,3.0,No ,$129.83
+1879,2023-01-14,303,Beauty,41.76,4,10,North,Bank Transfer,9.39,159.73,4.0,No,$41.76
+1880,2023-04-17,134,Toys,23.4,5,0,East,Cash on Delivery,4.93,121.93,4.0,No,$23.40
+1881,2023-04-21,221,Electronics,330.73,3,15,East,Credit Card,22.92,866.28,4.0,No,$330.73
+1882,2023-09-25,330,Electronics,205.33,3,10,West,Credit Card,15.7,570.09,5.0,No,£205.33
+1883,2023-01-11,313,Home & Garden,79.55,5,5,North,PayPal,11.37,389.23,4.0,No,£79.55
+1884,2023-02-27,119,Food & Beverages,24.12,6,10,North,,4.54,134.79,3.0,No,$24.12
+1885,2023-11-03,274,Books,5983.3,5,10,East,Cash on Delivery,6.06,98.54,4.0,No,$20.55
+1886,2023-04-01,130,Home & Garden,93.64,6,5,Central,Cash on Delivery,14.4,548.15,4.0,no,$93.64
+1887,2023-09-18,399,Electronics,469.4,2,5,South,Credit Card,24.66,916.52,5.0,No,469.4
+1888,2023-04-23,368,Sports,76.57,5,0,South,Cash on Delivery,5.37,388.22,5.0,No,$76.57
+1889,2023-02-24,107,Toys,33.29,5,5,East,Cash on Delivery,9.57,167.7,4.0,No,$33.29
+1890,2023-04-25,357,Home & Garden,210.99,3,15,Central,Credit Card,21.75,559.77,3.0,No,£210.99
+1891,2023-10-11,373,Toys,28.84,6,0,West,Cash on Delivery,14.59,187.63,,No,28.84
+1892,2023-11-17,213,Beauty,54.4,3,15,Central,Bank Transfer,13.69,152.41,3.0,No,£54.40
+1893,2023-11-11,314,Clothing,42.48,7,15,North,Cash on Delivery,7.55,260.31,3.0,No,42.48
+1894,2023-06-20,235,Books,13.6,8,0,North,Credit Card,0.5,109.3,5.0,No,13.6
+1895,2023-09-24,298,Clothing,49.62,4,0,East,Credit Card,6.67,205.15,,No,$49.62
+1896,2023-04-11,211,Toys,20.2,5,15,West,PayPal,10.93,96.78,4.0,No,$20.20
+1897,2023-05-14,206,Books,13.73,7,10,South,PayPal,11.55,98.05,4.0,No,13.73
+1898,2023-11-27,233,Books,6.92,8,15,North,Cash on Delivery,7.41,54.47,4.0, No,$6.92
+1899,2023-01-07,148,Toys,22.95,6,5,West,Credit Card,15.76,146.57,4.0,No ,£22.95
+1900,2023-02-15,347,Home & Garden,121.41,4,0,North,Bank Transfer,12.86,498.5,5.0,No,$121.41
+1901,2023-04-12,213,Food & Beverages,15.54,7,5,South,PayPal,3.64,106.98,,No,£15.54
+1902,2023-01-14,226,Books,13.29,8,5,East,PayPal,6.02,107.02,4.0,No,$13.29
+1903,2023-04-02,367,Electronics,290.88,3,10,East,,20.25,805.63,2.0, yes,290.88
+1904,2023-08-26,257,Sports,133.44,2,0,,Credit Card,8.85,275.73,4.0,Yes,$133.44
+1905,2023-06-29,273,Toys,45.42,6,0,South,Cash on Delivery,6.12,278.64,5.0,NO,$45.42
+1906,2023-11-26,386,Clothing,39.74,7,10,East,Credit Card,6.37,256.73,3.0,Yes,$39.74
+1907,2023-11-07,367,Food & Beverages,9.68,11,25,East,Bank Transfer,10.3,90.16,3.0, No,9.68
+1908,2023-06-02,156,Food & Beverages,10.49,6,5,East,Cash on Delivery,0.0,59.79,4.0,No ,10.49
+1909,2023-05-01,252,Clothing,43.11,5,5,East,Cash on Delivery,10.77,215.54,2.0,No,£43.11
+1910,2023-06-14,393,Beauty,36.34,3,0,South,PayPal,4.01,113.03,4.0,No,36.34
+1911,2023-08-28,215,Electronics,204.14,4,5,North,Credit Card,11.09,786.82,4.0,No,$204.14
+1912,2023-05-05,215,Clothing,28.77,5,10,North,Cash on Delivery,9.98,139.44,3.0,No,28.77
+1913,2023-09-09,163,Electronics,238.82,5,10,North,Cash on Delivery,19.14,1093.83,3.0,No,238.82
+1914,2023-06-25,138,Food & Beverages,19.34,5,5,East,Cash on Delivery,9.73,101.6,,no,$19.34
+1915,2023-08-15,319,Sports,141.38,2,0,,Credit Card,19.47,302.23,5.0,No,$141.38
+1916,2023-07-04,330,Electronics,227.03,2,15,East,Cash on Delivery,22.53,408.48,5.0,No,227.03
+1917,2023-05-15,392,Home & Garden,113.88,2,0,West,Credit Card,17.37,245.13,4.0,no,£113.88
+1918,2023-12-14,333,Books,9.44,8,10,South,Credit Card,5.0,72.97,5.0,No,$9.44
+1919,2023-10-23,178,Electronics,295.32,1,10,South,Bank Transfer,20.79,286.58,4.0,NO,$295.32
+1920,2023-03-15,119,Food & Beverages,11.56,7,0,South,Credit Card,,90.23,5.0,No,11.56
+1921,2023-11-20,397,Toys,39.07,3,10,North,Credit Card,4.62,110.11,5.0,No,$39.07
+1922,2023-07-24,211,Books,6.14,8,5,North,PayPal,3.35,50.01,,No ,$6.14
+1923,2023-11-27,202,Beauty,8584.72,7,15,East,Bank Transfer,5.88,221.27,3.0,No,$36.20
+1924,2023-11-03,371,Home & Garden,162.75,4,20,Central,Bank Transfer,11.82,532.62,5.0,Yes,£162.75
+1925,2023-06-30,280,Beauty,47.51,4,5,North,Cash on Delivery,7.79,188.33,4.0,Yes,$47.51
+1926,2023-01-12,168,Sports,403.62,2,5,North,,19.52,786.4,3.0,yes,$403.62
+1927,2023-05-05,367,Books,17.87,6,0,West,Cash on Delivery,11.05,118.27,4.0,Yes,£17.87
+1928,2023-08-12,399,Electronics,181.59,4,15,South,Cash on Delivery,16.68,634.09,2.0, yes,£181.59
+1929,2023-09-12,130,Food & Beverages,16.84,5,5,West,Cash on Delivery,9.41,89.4,,No,£16.84
+1930,2023-05-01,361,Home & Garden,57.6,5,10,East,Credit Card,12.91,272.11,5.0, No,$57.60
+1931,2023-03-15,224,Electronics,288.15,1,5,Central,Cash on Delivery,20.03,293.77,,NO,£288.15
+1932,2023-11-12,270,Electronics,197.8,2,15,South,Bank Transfer,18.46,354.72,5.0,No,197.8
+1933,2023-12-26,373,Books,23.71,5,10,East,Credit Card,8.21,114.9,,No,23.71
+1934,2023-08-06,393,Books,11.4,8,5,East,Credit Card,0.42,87.06,5.0,No,$11.40
+1935,2023-03-29,185,Sports,7191.55,4,15,,Credit Card,18.08,354.85,5.0,No,£99.05
+1936,2023-05-06,167,Food & Beverages,12.86,6,15,South,Cash on Delivery,5.45,71.04,4.0,No,$12.86
+1937,2023-01-10,125,Electronics,715.66,1,10,North,Credit Card,38.15,682.24,,No,$715.66
+1938,2023-12-02,276,Sports,89.42,4,15,East,PayPal,5.25,309.28,5.0,No,$89.42
+1939,2023-03-05,105,Electronics,749.99,2,20,East,Credit Card,41.84,1241.82,5.0,No,£749.99
+1940,2023-08-24,231,Food & Beverages,26.54,5,5,West,Cash on Delivery,10.94,137.0,3.0,NO,£26.54
+1941,2023-05-07,124,Toys,37.33,5,0,East,PayPal,7.17,193.82,, No,$37.33
+1942,2023-08-16,227,Books,18.04,7,5,East,Cash on Delivery,5.01,124.98,4.0,No,$18.04
+1943,2023-09-18,119,Sports,127.85,3,0,North,Cash on Delivery,13.29,396.84,5.0,No,£127.85
+1944,2023-11-11,350,Clothing,20.98,6,15,East,Credit Card,4.89,111.89,4.0,NO,$20.98
+1945,2023-04-11,165,Home & Garden,121.78,6,5,East,PayPal,5.28,699.43,3.0, No,$121.78
+1946,2023-01-06,208,Toys,44.76,3,5,West,Credit Card,11.79,139.36,5.0,No,£44.76
+1947,2023-03-14,361,Home & Garden,136.62,2,0,Central,Cash on Delivery,9.73,282.97,4.0,No,£136.62
+1948,2023-11-28,320,Clothing,27.24,6,10,North,Cash on Delivery,7.42,154.52,3.0, yes,$27.24
+1949,2023-11-22,170,Home & Garden,136.38,3,15,West,Credit Card,13.88,361.65,3.0,No,136.38
+1950,2023-08-31,124,Toys,68.77,4,10,North,Credit Card,8.93,256.5,5.0,No ,$68.77
+1951,2023-09-01,314,Clothing,102.59,3,5,South,PayPal,14.07,306.45,4.0,no,102.59
+1952,2023-09-23,224,Electronics,290.84,2,5,East,Bank Transfer,16.7,569.3,3.0,No,$290.84
+1953,2023-03-30,327,Sports,168.96,5,15,North,Bank Transfer,16.63,734.71,5.0,No,$168.96
+1954,2023-12-03,238,Toys,24.42,7,25,East,Cash on Delivery,4.92,133.12,5.0,No,$24.42
+1955,2023-06-28,213,Electronics,127.98,4,0,North,PayPal,16.66,528.58,4.0,No,127.98
+1956,2023-06-16,240,Clothing,34.64,4,0,North,Credit Card,5.64,144.2,4.0,No,$34.64
+1957,2023-08-04,321,Electronics,655.39,1,15,East,Cash on Delivery,35.25,592.33,3.0,No,$655.39
+1958,2023-01-24,369,Clothing,47.96,2,10,East,Credit Card,9.46,95.79,3.0,No,$47.96
+1959,2023-03-26,121,Home & Garden,123.96,3,15,Central,Cash on Delivery,14.89,330.99,3.0,No,$123.96
+1960,2023-10-16,270,Sports,90.38,5,10,East,PayPal,6.99,413.7,,No,$90.38
+1961,2023-02-14,116,Sports,272.06,3,10,East,Credit Card,17.17,751.73,5.0,No,£272.06
+1962,2023-09-02,249,Books,33.82,5,5,South,Cash on Delivery,6.56,167.2,5.0,no,$33.82
+1963,2023-04-26,366,Clothing,166.79,3,0,North,Cash on Delivery,17.37,517.74,4.0,no,$166.79
+1964,2023-06-18,213,Food & Beverages,16.32,6,0,North,Cash on Delivery,0.01,97.93,5.0,No,$16.32
+1965,2023-05-13,380,Home & Garden,162.3,3,5,East,Credit Card,13.18,475.74,4.0,YES,$162.30
+1966,2023-06-06,293,Beauty,20.3,7,5,East,Credit Card,7.89,142.88,3.0,Yes,$20.30
+1967,2023-10-10,380,Books,31.39,4,5,South,Cash on Delivery,7.15,126.43,4.0,No,£31.39
+1968,2023-05-16,323,Electronics,167.32,4,10,East,PayPal,17.3,619.65,,No,$167.32
+1969,2023-08-20,135,Sports,117.02,5,0,East,Bank Transfer,10.63,595.73,4.0,no,$117.02
+1970,2023-07-19,174,Clothing,31.78,5,5,North,Credit Card,6.04,157.0,4.0,yes,$31.78
+1971,2023-09-22,224,Sports,78.22,5,0,North,Cash on Delivery,10.69,401.79,4.0,No ,$78.22
+1972,2023-12-10,156,Electronics,197.38,6,15,West,PayPal,20.17,1026.81,5.0,No,$197.38
+1973,2023-10-14,257,Electronics,221.37,3,15,East,Bank Transfer,14.9,579.39,5.0,no,$221.37
+1974,2023-04-14,249,Food & Beverages,13.49,7,5,West,Cash on Delivery,12.22,101.93,4.0,No,$13.49
+1975,2023-01-16,386,Clothing,41.81,4,15,North,Bank Transfer,5.13,147.28,3.0,No,$41.81
+1976,2023-05-03,233,Food & Beverages,26.8,6,0,Central,Cash on Delivery,9.51,170.31,3.0,No,$26.80
+1977,2023-08-30,336,Clothing,31.66,6,5,North,Cash on Delivery,5.0,185.46,,No,$31.66
+1978,2023-01-27,382,Books,16.75,7,0,North,Cash on Delivery,9.9,127.15,4.0,NO,$16.75
+1979,2023-07-27,363,Sports,193.05,2,5,Central,Cash on Delivery,9.99,376.78,4.0,NO,193.05
+1980,2023-08-30,164,Books,11.61,7,10,South,Cash on Delivery,6.77,79.91,4.0,No,$11.61
+1981,2023-05-30,257,Clothing,38.41,6,5,East,Cash on Delivery,7.02,225.96,5.0,NO,$38.41
+1982,2023-10-26,213,Clothing,49.01,5,10,North,Credit Card,2.41,222.96,,Yes,49.01
+1983,2023-02-28,226,Electronics,541.12,3,5,,Credit Card,32.99,1575.18,2.0,Yes,£541.12
+1984,2023-02-09,213,Clothing,60.61,4,10,Central,Credit Card,14.46,232.66,4.0,NO,$60.61
+1985,2023-10-13,346,Sports,80.51,5,0,South,Credit Card,10.79,413.34,4.0, No,£80.51
+1986,2023-07-27,240,Beauty,55.19,5,10,East,Credit Card,0.0,248.36,4.0,Yes,£55.19
+1987,2023-09-30,270,Food & Beverages,10.18,7,0,North,PayPal,9.61,80.87,4.0,No,$10.18
+1988,2023-07-03,395,Toys,41.24,5,0,East,PayPal,4.85,211.05,5.0, No,$41.24
+1989,2023-04-26,123,Toys,35.98,4,5,South,Bank Transfer,8.86,145.58,3.0,No,35.98
+1990,2023-11-08,256,Sports,90.02,3,25,North,Credit Card,11.72,214.26,4.0,No,$90.02
+1991,2023-11-03,333,Clothing,36.16,5,10,South,Credit Card,4.18,166.9,4.0,No,£36.16
+1992,2023-10-02,152,Food & Beverages,11.34,8,0,North,Cash on Delivery,7.55,98.27,4.0,No,$11.34
+1993,2023-05-06,289,Sports,137.19,2,10,Central,PayPal,15.7,262.64,5.0,No,$137.19
+1994,2023-08-28,177,Books,27.73,7,0,South,Bank Transfer,0.17,194.28,,NO,$27.73
+1995,2023-06-08,361,Electronics,218.14,4,5,,PayPal,19.41,848.34,4.0,Yes,£218.14
+1996,2023-02-19,206,Home & Garden,176.06,2,5,South,Cash on Delivery,11.48,345.99,3.0,No ,$176.06
+1997,2023-12-04,208,Home & Garden,49.31,3,10,South,Bank Transfer,4.9,138.04,3.0,Yes,£49.31
+1998,2023-03-13,284,Food & Beverages,13.19,7,15,East,Cash on Delivery,4.45,82.93,3.0,No ,$13.19
+1999,2023-12-15,160,Books,14.77,6,20,Central,Cash on Delivery,11.56,82.46,5.0,No,$14.77
+2000,2023-07-08,192,Home & Garden,88.84,4,5,South,Cash on Delivery,9.27,346.86,4.0, No,88.84
+2001,2023-04-03,232,Beauty,27.13,5,15,West,Bank Transfer,13.0,128.3,2.0,No,$27.13
+2002,2023-08-12,213,Electronics,214.84,1,10,East,PayPal,11.72,205.08,4.0,Yes,£214.84
+2003,2023-11-21,270,Home & Garden,162.02,3,10,North,Credit Card,10.87,448.32,5.0,No,$162.02
+2004,2023-10-14,285,Electronics,273.18,2,5,East,PayPal,18.31,537.35,4.0,No,$273.18
+2005,2023-11-05,276,Sports,34.29,6,15,East,Cash on Delivery,12.41,187.29,4.0,No,$34.29
+2006,2023-09-20,298,Food & Beverages,6.12,8,0,East,Cash on Delivery,4.96,53.92,4.0,NO,$6.12
+2007,2023-10-02,200,Clothing,40.61,7,15,West,Cash on Delivery,15.29,256.92,5.0,No ,£40.61
+2008,2023-11-15,141,Food & Beverages,22.21,4,20,South,Bank Transfer,6.23,77.3,4.0, No,$22.21
+2009,2023-04-28,324,Clothing,13.92,8,0,Central,Cash on Delivery,9.25,120.61,3.0,NO,13.92
+2010,2023-07-24,354,Food & Beverages,13.76,7,5,West,Cash on Delivery,9.95,101.45,3.0,No,$13.76
+2011,2023-04-17,185,Toys,22.55,7,10,East,Credit Card,5.62,147.68,4.0,No,$22.55
+2012,2023-12-27,229,Toys,58.73,4,25,East,PayPal,9.75,185.94,2.0, Yes,$58.73
+2013,2023-12-13,259,Electronics,247.47,4,25,South,Credit Card,21.5,763.91,4.0,No,$247.47
+2014,2023-01-21,271,Beauty,52.48,4,5,Central,Credit Card,13.7,213.12,3.0,No ,£52.48
+2015,2023-10-06,299,Sports,112.68,3,10,East,Cash on Delivery,14.2,318.44,3.0, No,$112.68
+2016,2023-12-06,119,Clothing,18.95,8,15,North,PayPal,3.05,131.91,3.0,No,18.95
+2017,2023-04-01,314,Toys,43.07,5,5,South,Cash on Delivery,5.91,210.49,5.0,No,$43.07
+2018,2023-08-21,123,Clothing,61.25,5,0,East,Credit Card,5.89,312.14,4.0,Yes,$61.25
+2019,2023-12-03,249,Food & Beverages,22.78,7,10,North,Credit Card,7.08,150.59,4.0, No,22.78
+2020,2023-01-18,346,Electronics,1000.0,1,10,North,Cash on Delivery,53.92,953.92,4.0,No,1000.0
+2021,2023-10-03,240,Sports,37.04,6,0,East,PayPal,9.04,231.28,4.0,no,£37.04
+2022,2023-05-16,150,Books,35.53,5,0,South,Cash on Delivery,3.98,181.63,5.0,No,£35.53
+2023,2023-12-06,397,Electronics,259.84,3,25,South,PayPal,18.12,602.76,4.0,Yes,$259.84
+2024,2023-12-22,367,Clothing,63.5,4,10,South,PayPal,10.24,238.84,3.0,Yes,$63.50
+2025,2023-12-13,330,Electronics,293.25,1,20,North,Bank Transfer,13.47,248.07,5.0,No,$293.25
+2026,2023-07-18,231,Home & Garden,113.24,3,5,East,Bank Transfer,17.03,339.76,4.0,No,113.24
+2027,2023-11-19,160,Clothing,41.36,6,25,East,Bank Transfer,6.22,192.34,3.0, No,£41.36
+2028,2023-11-14,382,Books,17.69,7,15,North,Cash on Delivery,0.0,105.26,3.0,No,£17.69
+2029,2023-05-24,271,Clothing,25.76,6,0,,Credit Card,6.76,161.32,4.0,No ,$25.76
+2030,2023-11-10,355,Clothing,80.05,4,15,East,PayPal,9.1,281.27,4.0, No,$80.05
+2031,2023-01-19,211,Sports,85.27,4,10,North,Cash on Delivery,9.02,315.99,5.0,No ,$85.27
+2032,2023-08-30,209,Electronics,170.5,5,15,North,PayPal,16.5,741.12,4.0,No,$170.50
+2033,2023-04-20,397,Food & Beverages,14.11,7,5,North,Cash on Delivery,7.95,101.78,3.0,NO,$14.11
+2034,2023-03-06,267,Food & Beverages,33.12,5,0,West,Cash on Delivery,12.55,178.15,5.0,No,$33.12
+2035,2023-02-10,144,Sports,80.34,5,15,West,Cash on Delivery,15.37,356.82,5.0,No ,£80.34
+2036,2023-10-03,170,Books,17.94,6,0,West,Cash on Delivery,10.58,118.22,4.0,No,$17.94
+2037,2023-06-01,256,Food & Beverages,12.26,9,5,East,PayPal,10.94,115.76,4.0,No ,£12.26
+2038,2023-10-12,119,Electronics,438.23,1,10,East,Credit Card,,416.88,4.0,No,$438.23
+2039,2023-02-03,247,Electronics,422.65,4,5,East,Credit Card,26.55,1632.62,4.0,No,$422.65
+2040,2023-05-23,232,Clothing,138.61,3,0,East,Bank Transfer,12.13,427.96,5.0,Yes,$138.61
+2041,2023-08-11,335,Toys,26.87,5,0,North,PayPal,8.78,143.13,5.0,No,$26.87
+2042,2023-11-01,213,Electronics,419.1,1,20,East,Credit Card,23.42,358.7,4.0,Yes,419.1
+2043,2023-05-24,395,Books,15.75,6,15,West,PayPal,5.56,85.88,5.0,No,$15.75
+2044,2023-09-09,159,Beauty,82.84,3,0,East,Cash on Delivery,9.61,258.13,2.0,YES,$82.84
+2045,2023-11-25,282,Food & Beverages,12.33,6,20,South,Cash on Delivery,6.46,65.64,5.0, No,$12.33
+2046,2023-09-06,130,Books,21.77,6,0,South,Bank Transfer,10.56,141.18,3.0, No,$21.77
+2047,2023-04-21,316,Electronics,272.17,4,10,East,Credit Card,14.8,994.61,3.0,No,£272.17
+2048,2023-01-13,399,Food & Beverages,17.11,7,0,East,PayPal,9.32,129.09,4.0,No,17.11
+2049,2023-11-21,343,Books,15.7,7,25,West,Credit Card,17.89,100.32,4.0,No,$15.70
+2050,2023-01-11,275,Electronics,340.33,2,15,South,Credit Card,20.88,599.44,,No,£340.33
+2051,2023-11-22,256,Electronics,283.06,2,20,West,Bank Transfer,20.28,473.18,3.0,No ,283.06
+2052,2023-08-07,350,Food & Beverages,19.67,8,10,East,Cash on Delivery,4.76,146.38,,NO,$19.67
+2053,2023-12-11,381,Sports,231.14,2,20,West,Credit Card,21.6,391.42,4.0,YES,$231.14
+2054,2023-11-03,397,Toys,48.01,6,25,East,Credit Card,9.09,225.14,4.0,NO,48.01
+2055,2023-12-31,225,Food & Beverages,27.28,5,20,East,PayPal,4.59,113.71,4.0,No,$27.28
+2056,2023-06-05,397,Books,11.94,7,15,East,Bank Transfer,10.26,81.3,4.0,No,$11.94
+2057,2023-10-24,152,Books,9.62,9,5,East,PayPal,2.14,84.39,4.0, No,£9.62
+2058,2023-06-22,184,Home & Garden,225.72,4,5,Central,Credit Card,16.07,873.81,4.0,No,$225.72
+2059,2023-07-21,130,Clothing,85.23,4,5,North,Credit Card,12.58,336.45,4.0,No,85.23
+2060,2023-09-10,189,Home & Garden,292.36,2,5,North,PayPal,12.79,568.27,5.0,No ,$292.36
+2061,2023-11-22,329,Toys,21.69,6,15,Central,Cash on Delivery,10.47,121.09,4.0,No,21.69
+2062,2023-12-26,355,Books,13.37,7,15,East,Cash on Delivery,15.02,94.57,3.0,No,£13.37
+2063,2023-10-25,335,Food & Beverages,7.78,9,5,East,PayPal,5.35,71.87,4.0,No,$7.78
+2064,2023-06-27,293,Home & Garden,115.05,4,0,East,Cash on Delivery,7.39,467.59,4.0,No,£115.05
+2065,2023-06-29,263,Books,24.69,6,0,North,Cash on Delivery,,154.2,5.0,No,$24.69
+2066,2023-10-15,314,Books,11.88,9,5,West,Credit Card,10.44,112.01,,Yes,£11.88
+2067,2023-04-24,224,Books,20.66,6,15,East,PayPal,6.51,111.88,3.0,No,$20.66
+2068,2023-03-02,352,Sports,95.46,4,0,South,PayPal,11.76,393.6,4.0,NO,$95.46
+2069,2023-06-06,304,Clothing,64.67,3,5,South,Credit Card,5.12,189.43,3.0,NO,£64.67
+2070,2023-05-12,309,Books,8.45,5,10,West,Bank Transfer,15.49,53.52,4.0,No,$8.45
+2071,2023-05-15,273,Electronics,313.06,3,10,North,PayPal,21.39,866.65,3.0,No,$313.06
+2072,2023-04-22,366,Home & Garden,31.38,5,0,West,Cash on Delivery,13.75,170.65,4.0,No,$31.38
+2073,2023-01-22,183,Home & Garden,127.51,3,5,South,Credit Card,9.49,372.89,4.0,No,£127.51
+2074,2023-01-10,221,Sports,46.47,5,0,East,Cash on Delivery,11.18,243.53,,NO,$46.47
+2075,2023-12-27,334,Beauty,79.2,4,25,Central,Cash on Delivery,13.19,250.79,4.0,No,79.2
+2076,2023-07-01,256,Books,22.13,7,0,East,PayPal,6.94,161.85,,No,£22.13
+2077,2023-06-16,367,Sports,132.59,4,0,South,Bank Transfer,,539.19,4.0,No ,$132.59
+2078,2023-09-27,213,Books,32.09,5,0,East,Credit Card,3.61,164.06,5.0,No,$32.09
+2079,2023-04-16,214,Books,9.33,9,0,South,Credit Card,7.53,91.5,3.0,No,£9.33
+2080,2023-12-15,367,Electronics,718.71,2,25,South,,39.6,1117.66,5.0,No,$718.71
+2081,2023-10-30,249,Clothing,87.66,4,0,Central,Credit Card,11.82,362.46,4.0,No,87.66
+2082,2023-02-18,265,Clothing,48.86,4,0,West,Credit Card,10.51,205.95,,No,£48.86
+2083,2023-06-27,208,Home & Garden,247.02,2,10,East,Credit Card,19.45,464.09,4.0,Yes,$247.02
+2084,2023-11-23,189,Electronics,172.54,3,10,South,PayPal,11.74,477.6,3.0,Yes,$172.54
+2085,2023-12-13,298,Electronics,198.65,3,10,North,Bank Transfer,14.58,550.94,5.0,No,£198.65
+2086,2023-07-16,141,Clothing,40.57,5,10,North,PayPal,7.07,189.64,5.0,No,$40.57
+2087,2023-09-05,364,Beauty,33.26,5,10,East,Cash on Delivery,0.91,150.58,3.0,No,$33.26
+2088,2023-03-27,335,Clothing,32.43,3,15,West,Credit Card,7.21,89.91,4.0,No,£32.43
+2089,2023-12-29,163,Home & Garden,258.06,2,25,East,PayPal,18.91,406.0,3.0,Yes,$258.06
+2090,2023-04-21,308,Electronics,263.58,4,10,,,20.97,969.86,4.0,no,263.58
+2091,2023-12-12,287,Books,17.89,6,10,North,Cash on Delivery,9.06,105.67,,No,$17.89
+2092,2023-09-17,161,Clothing,41.35,5,10,South,Cash on Delivery,9.97,196.04,3.0,Yes,$41.35
+2093,2023-09-03,189,Clothing,22.13,7,10,North,Cash on Delivery,8.26,147.68,3.0,No,$22.13
+2094,2023-08-02,229,Books,17.17,6,10,South,Credit Card,11.32,104.04,5.0,No,17.17
+2095,2023-04-20,310,Electronics,115.31,2,5,North,Cash on Delivery,10.52,229.61,5.0,Yes,£115.31
+2096,2023-03-31,294,Electronics,289.88,3,5,Central,Credit Card,26.44,852.6,4.0, No,$289.88
+2097,2023-04-17,271,Clothing,27.75,5,10,North,Cash on Delivery,4.63,129.5,3.0, yes,$27.75
+2098,2023-04-04,329,Electronics,810.31,1,15,Central,Credit Card,57.87,746.63,,yes,£810.31
+2099,2023-10-28,323,Electronics,473.17,2,20,South,Credit Card,34.61,791.68,3.0,No,$473.17
+2100,2023-06-04,291,Clothing,57.99,5,0,Central,Credit Card,12.94,302.89,2.0, No,$57.99
+2101,2023-01-30,336,Toys,55.18,4,0,East,Credit Card,8.92,229.64,4.0,No,$55.18
+2102,2023-12-21,208,Books,9.82,8,10,Central,Cash on Delivery,14.57,85.27,3.0,No,$9.82
+2103,2023-11-24,365,Books,19.68,8,20,North,Cash on Delivery,5.54,131.49,5.0,No,$19.68
+2104,2023-12-07,290,Clothing,60.78,4,10,East,PayPal,6.07,224.88,3.0,No,£60.78
+2105,2023-12-30,345,Beauty,49.45,5,10,Central,Cash on Delivery,15.09,237.62,4.0, No,£49.45
+2106,2023-03-30,274,Home & Garden,264.49,2,20,North,PayPal,18.46,441.64,5.0,NO,$264.49
+2107,2023-06-20,169,Electronics,432.69,2,5,North,Credit Card,27.18,849.29,,No ,£432.69
+2108,2023-10-22,273,Books,17.33,6,10,South,Credit Card,3.36,96.94,4.0,No,$17.33
+2109,2023-10-03,214,Electronics,131.15,3,0,Central,Credit Card,11.4,404.85,4.0,Yes,$131.15
+2110,2023-03-21,308,Clothing,34.03,6,10,East,PayPal,,191.17,5.0,No,$34.03
+2111,2023-11-07,253,Books,14.11,9,15,East,PayPal,8.42,116.36,4.0,No,$14.11
+2112,2023-04-18,350,Food & Beverages,18.51,6,15,North,Credit Card,5.25,99.65,3.0,No,$18.51
+2113,2023-04-18,304,Home & Garden,79.56,4,15,North,Credit Card,,283.79,5.0,NO,79.56
+2114,2023-08-10,306,Sports,350.65,3,5,West,Credit Card,25.42,1024.77,4.0,no,$350.65
+2115,2023-08-29,169,Beauty,92.49,4,0,North,Cash on Delivery,6.46,376.42,4.0,No,$92.49
+2116,2023-08-25,396,Electronics,405.39,3,5,East,Credit Card,25.07,1180.43,3.0,No,£405.39
+2117,2023-02-19,352,Clothing,57.02,6,5,Central,PayPal,12.6,337.61,5.0,No,£57.02
+2118,2023-11-23,338,Home & Garden,125.91,1,20,North,PayPal,13.61,114.34,,No ,£125.91
+2119,2023-05-04,208,Home & Garden,86.98,2,5,East,PayPal,7.02,172.28,4.0, No,$86.98
+2120,2023-03-10,273,Home & Garden,145.53,3,5,North,Credit Card,16.38,431.14,4.0,no,$145.53
+2121,2023-11-26,142,Food & Beverages,20.1,7,10,East,PayPal,11.91,138.54,5.0,No,$20.10
+2122,2023-12-16,273,Sports,56.43,3,20,North,Credit Card,7.7,143.13,3.0,No,$56.43
+2123,2023-11-19,148,Books,17.73,3,25,East,PayPal,9.64,49.53,5.0,No,$17.73
+2124,2023-11-05,275,Clothing,50.89,5,10,South,Credit Card,4.38,233.38,,Yes,$50.89
+2125,2023-09-19,298,Toys,11.3,7,5,East,Cash on Delivery,8.79,83.94,4.0,No,£11.30
+2126,2023-08-15,224,Beauty,28.18,4,0,East,Cash on Delivery,9.55,122.27,3.0,No,$28.18
+2127,2023-02-16,259,Toys,23.85,5,5,North,Cash on Delivery,8.78,122.07,4.0,No,$23.85
+2128,2023-06-24,363,Electronics,770.95,1,10,East,Credit Card,43.5,737.36,3.0,no,$770.95
+2129,2023-06-12,136,Books,19.81,6,0,South,PayPal,0.0,118.86,5.0,No,$19.81
+2130,2023-05-02,338,Electronics,153.86,3,5,East,Cash on Delivery,10.77,449.27,3.0, No,$153.86
+2131,2023-10-11,156,Clothing,70.13,5,0,North,Credit Card,6.63,357.28,4.0,Yes,$70.13
+2132,2023-07-27,118,Electronics,138.4,1,5,East,Bank Transfer,8.99,140.47,4.0,no,138.4
+2133,2023-02-13,161,Books,25.77,5,5,North,Cash on Delivery,6.66,129.07,3.0,No,25.77
+2134,2023-04-16,327,Sports,82.96,3,0,South,PayPal,7.89,256.77,,NO,$82.96
+2135,2023-09-29,227,Electronics,286.28,2,15,North,Credit Card,16.84,503.52,4.0,No,£286.28
+2136,2023-02-10,362,Home & Garden,271.66,2,15,East,Credit Card,15.41,477.23,5.0,No,$271.66
+2137,2023-11-16,270,Home & Garden,73.56,5,10,South,Credit Card,6.53,337.55,3.0,No,$73.56
+2138,2023-07-26,107,Clothing,27.35,4,0,West,Credit Card,14.73,124.13,4.0,Yes,27.35
+2139,2023-07-21,314,Electronics,224.08,3,15,West,Credit Card,19.22,590.62,5.0,No,$224.08
+2140,2023-08-29,136,Home & Garden,235.29,3,20,,Credit Card,15.22,579.92,4.0, Yes,£235.29
+2141,2023-11-09,338,Toys,13.72,9,10,East,Cash on Delivery,4.32,115.45,5.0,No,$13.72
+2142,2023-06-04,154,Electronics,72.8,4,0,North,Cash on Delivery,9.66,300.86,4.0,No,$72.80
+2143,2023-09-27,213,Electronics,239.42,3,5,South,Credit Card,18.34,700.69,3.0,No,$239.42
+2144,2023-08-20,325,Clothing,72.47,2,5,East,Cash on Delivery,0.0,137.69,3.0,Yes,£72.47
+2145,2023-05-04,386,Beauty,78.97,2,0,East,Cash on Delivery,12.01,169.95,5.0,No ,£78.97
+2146,2023-11-23,215,Sports,83.29,5,10,East,Cash on Delivery,13.47,388.28,4.0,No,$83.29
+2147,2023-11-02,346,Sports,85.48,4,15,South,Cash on Delivery,6.12,296.75,4.0,Yes,85.48
+2148,2023-09-20,163,Clothing,97.93,5,5,South,PayPal,6.98,472.15,4.0,Yes,$97.93
+2149,2023-11-16,341,Books,6788.22,7,10,North,Credit Card,3.94,41.05,4.0,No,$5.89
+2150,2023-11-20,299,Electronics,247.03,3,20,East,PayPal,15.08,607.95,4.0,Yes,£247.03
+2151,2023-10-07,163,Books,16.5,8,5,East,Cash on Delivery,6.5,131.9,4.0,No,$16.50
+2152,2023-11-12,199,Food & Beverages,22.12,6,10,East,,0.27,119.72,4.0,Yes,$22.12
+2153,2023-10-03,142,Books,11.62,7,0,North,Cash on Delivery,2.23,83.57,4.0,NO,$11.62
+2154,2023-09-28,221,Food & Beverages,17.97,6,10,South,Cash on Delivery,10.52,107.56,4.0,NO,£17.97
+2155,2023-09-07,164,Sports,30.26,4,0,South,PayPal,3.73,124.77,3.0,NO,$30.26
+2156,2023-10-20,297,Electronics,215.87,4,15,,Credit Card,19.52,753.48,5.0,No,$215.87
+2157,2023-03-23,399,Food & Beverages,22.16,5,15,South,Credit Card,7.17,101.35,3.0,No,$22.16
+2158,2023-11-24,104,Electronics,183.58,4,10,West,PayPal,13.75,674.64,5.0,Yes,$183.58
+2159,2023-11-21,273,Books,15.45,5,10,West,Cash on Delivery,12.68,82.21,4.0,no,£15.45
+2160,2023-01-15,278,Electronics,375.11,1,10,East,Bank Transfer,23.4,361.0,4.0,No,$375.11
+2161,2023-11-10,373,Electronics,252.78,4,25,East,PayPal,16.27,774.61,4.0,No,£252.78
+2162,2023-03-10,262,Home & Garden,152.46,3,15,North,Cash on Delivery,13.36,402.13,3.0,No,152.46
+2163,2023-05-30,273,Clothing,33.99,7,10,West,Cash on Delivery,13.12,227.26,2.0,Yes,$33.99
+2164,2023-10-17,249,Home & Garden,126.26,3,0,North,Cash on Delivery,13.44,392.22,3.0,no,$126.26
+2165,2023-03-24,188,Books,20.35,4,5,Central,Credit Card,14.55,91.88,4.0,No ,$20.35
+2166,2023-11-08,121,Electronics,324.49,4,20,East,Bank Transfer,22.45,1060.82,4.0,No,$324.49
+2167,2023-11-11,229,Electronics,223.75,2,20,South,PayPal,12.06,370.06,5.0,No ,$223.75
+2168,2023-07-31,121,Books,16.78,7,0,Central,Credit Card,9.42,126.88,4.0,No,$16.78
+2169,2023-01-04,274,Clothing,78.62,4,0,North,Credit Card,17.76,332.24,3.0,No,78.62
+2170,2023-05-12,200,Sports,37.67,4,10,East,Cash on Delivery,9.06,144.67,3.0,No,$37.67
+2171,2023-09-06,271,Sports,187.45,3,5,East,Credit Card,21.48,555.71,5.0,No,$187.45
+2172,2023-12-25,142,Food & Beverages,14.93,9,10,North,Bank Transfer,9.93,130.86,5.0,no,$14.93
+2173,2023-09-11,380,Sports,129.89,4,0,South,Credit Card,12.22,531.78,5.0,Yes,$129.89
+2174,2023-05-02,367,Home & Garden,254.75,3,15,East,PayPal,18.64,668.25,5.0,No,$254.75
+2175,2023-09-12,162,Sports,52.89,6,10,East,Cash on Delivery,7.53,293.14,4.0,No,£52.89
+2176,2023-08-11,212,Clothing,38.58,5,0,North,PayPal,1.72,194.62,5.0,Yes,$38.58
+2177,2023-10-28,289,Clothing,47.61,5,0,Central,Bank Transfer,12.43,250.48,4.0,No,$47.61
+2178,2023-02-28,133,Toys,19.82,5,0,North,Cash on Delivery,9.62,108.72,5.0, No,$19.82
+2179,2023-10-23,213,Home & Garden,333.32,3,20,North,PayPal,19.87,819.84,4.0,No,$333.32
+2180,2023-08-12,182,Toys,19.11,7,5,South,Cash on Delivery,7.19,134.27,,No,$19.11
+2181,2023-12-19,373,Toys,22.22,5,15,North,Bank Transfer,8.67,103.1,,No,$22.22
+2182,2023-06-02,355,Food & Beverages,19.57,8,5,North,PayPal,3.25,151.98,4.0,NO,$19.57
+2183,2023-09-12,280,Food & Beverages,9.69,7,0,Central,Bank Transfer,9.13,76.96,,No,$9.69
+2184,2023-12-08,265,Home & Garden,114.87,3,20,South,Bank Transfer,7.69,283.38,5.0,No ,114.87
+2185,2023-02-26,379,Clothing,64.46,5,5,North,Credit Card,5.76,311.94,4.0,No,64.46
+2186,2023-12-10,380,Books,12.7,7,10,North,PayPal,1.77,81.78,,No,£12.70
+2187,2023-09-30,392,Clothing,52.49,5,0,East,Credit Card,4.92,267.37,3.0,No,$52.49
+2188,2023-02-05,141,Books,11.51,7,5,West,Bank Transfer,14.83,91.37,4.0,NO,$11.51
+2189,2023-05-17,152,Sports,49.24,5,15,South,Cash on Delivery,4.72,213.99,3.0,No,49.24
+2190,2023-10-06,304,Sports,123.32,4,0,North,Credit Card,11.55,504.83,4.0,No,£123.32
+2191,2023-02-04,273,Clothing,132.26,4,10,,,10.1,486.24,4.0,NO,$132.26
+2192,2023-08-25,106,Electronics,302.77,1,15,North,Bank Transfer,23.68,281.03,4.0,No,$302.77
+2193,2023-06-03,123,Home & Garden,156.69,2,0,North,Credit Card,16.77,330.15,5.0,No,$156.69
+2194,2023-09-08,367,Electronics,424.17,3,5,,PayPal,28.8,1237.68,4.0,No,$424.17
+2195,2023-01-24,361,Food & Beverages,9.37,8,0,North,Cash on Delivery,6.39,81.35,4.0,No,£9.37
+2196,2023-11-21,213,Clothing,128.84,3,20,East,Cash on Delivery,10.75,319.97,5.0,Yes,$128.84
+2197,2023-12-23,367,Electronics,331.94,1,15,South,Credit Card,18.02,300.17,4.0,NO,$331.94
+2198,2023-12-21,283,Electronics,4621.84,1,15,Central,Credit Card,49.75,626.37,5.0,No,678.38
+2199,2023-10-19,341,Books,10.4,5,5,Central,Credit Card,8.24,57.64,,No,£10.40
+2200,2023-03-11,233,Books,37.23,5,10,East,Cash on Delivery,8.85,176.38,5.0,no,$37.23
+1393,2023-06-12,304,Electronics,233.15,2,15,South,Credit Card,15.82,412.18,4.0, No,233.15
+2027,2023-11-19,160,Clothing,41.36,6,25,East,Bank Transfer,6.22,192.34,3.0, No,£41.36
+1951,2023-09-01,314,Clothing,102.59,3,5,South,PayPal,14.07,306.45,4.0,no,102.59
+1660,2023-08-22,341,Sports,90.6,4,0,East,Bank Transfer,15.03,377.43,,No,$90.60
+1642,2023-05-25,233,Home & Garden,46.15,7,0,North,Cash on Delivery,12.33,335.38,4.0,no,$46.15
+1685,2023-12-08,100,Electronics,180.7,3,10,North,PayPal,14.31,502.2,3.0,No,$180.70
+1115,2023-09-12,164,Home & Garden,208.9,3,5,North,Credit Card,18.18,613.54,2.0,No,$208.90
+1002,2023-12-15,304,Electronics,270.2,3,15,South,Credit Card,13.91,702.92,4.0,No,$270.20
+1031,2023-09-03,273,Food & Beverages,8.05,7,0,North,Bank Transfer,3.38,59.73,3.0,No,$8.05
+1015,2023-04-02,131,Sports,137.98,2,5,East,Credit Card,11.43,273.59,5.0,no,$137.98
+1968,2023-05-16,323,Electronics,167.32,4,10,East,PayPal,17.3,619.65,,No,$167.32
+2117,2023-02-19,352,Clothing,57.02,6,5,Central,PayPal,12.6,337.61,5.0,No,£57.02
+1481,2023-09-10,281,Clothing,45.73,5,5,North,Credit Card,4.73,221.95,4.0,No,$45.73
+1819,2023-01-28,299,Electronics,354.5,2,15,South,PayPal,18.78,621.43,,No,354.5
+2186,2023-12-10,380,Books,12.7,7,10,North,PayPal,1.77,81.78,,No,£12.70
+1688,2023-05-09,311,Clothing,62.49,5,0,South,Credit Card,5.14,317.59,4.0, yes,62.49
+1045,2023-05-01,102,Toys,10.9,7,0,West,Cash on Delivery,9.35,85.65,4.0,No,$10.90
+1361,2023-06-17,265,Clothing,55.39,5,5,North,Cash on Delivery,6.66,269.76,4.0,No,$55.39
+2065,2023-06-29,263,Books,24.69,6,0,North,Cash on Delivery,,154.2,5.0,No,$24.69
+1197,2023-10-12,189,Home & Garden,146.35,4,10,North,Credit Card,6.37,533.23,4.0,No,146.35
+1772,2023-11-15,314,Food & Beverages,8.75,7,15,North,Credit Card,5.41,57.47,5.0,No,$8.75
+1537,2023-11-16,161,Home & Garden,79.87,4,10,East,Cash on Delivery,5.6,293.13,,No,$79.87
+1612,2023-11-03,349,Toys,28.67,6,10,South,PayPal,2.93,157.75,4.0,No,$28.67
+1071,2023-10-26,256,Sports,126.79,3,0,West,Cash on Delivery,15.79,396.16,5.0, No,£126.79
+1375,2023-02-07,379,Clothing,51.6,4,5,Central,Bank Transfer,9.73,205.81,5.0,No,$51.60
+1711,2023-10-22,343,Clothing,28.44,6,0,North,Cash on Delivery,2.37,173.01,3.0,No,$28.44
+1144,2023-05-17,396,Sports,56.51,5,0,South,PayPal,10.76,293.31,2.0, yes,$56.51
+1694,2023-04-25,189,Clothing,48.91,4,5,South,Cash on Delivery,12.53,198.39,4.0,No,48.91
+2148,2023-09-20,163,Clothing,97.93,5,5,South,PayPal,6.98,472.15,4.0,Yes,$97.93
+1981,2023-05-30,257,Clothing,38.41,6,5,East,Cash on Delivery,7.02,225.96,5.0,NO,$38.41
